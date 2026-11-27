@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-26T17:17:56+00:00",
-  "day": "2026-11-26",
+  "updated": "2026-11-27T16:57:12+00:00",
+  "day": "2026-11-27",
   "days_back": 45,
-  "total": 253,
+  "total": 246,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -872,32 +872,6 @@
               "links": {
                 "project": "https://play-policy.github.io/"
               }
-            },
-            {
-              "id": "2610.17161",
-              "title": "Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation",
-              "authors": [
-                "Ying Yuan",
-                "David Held",
-                "Jitendra Malik",
-                "Haozhi Qi"
-              ],
-              "abstract": "Teleoperation is widely used to collect high-quality demonstrations for robot learning. Dexterous manipulation, however, requires coordinated control of motion and contact forces. Operators can specify motion, but struggle to reproduce the subtle force adjustments of human manipulation without feeling the robot's contacts. We introduce Force-Modulated Dexterity (FOMO-Dex), a unified compliance formulation for contact-rich manipulation. FOMO-Dex expresses nominal actions in coordinates defined by task geometry and contact structure. It applies force-driven motion corrections along selected directions while leaving the remaining command components unchanged. Across card picking, paper cutting, screwdriving, and nut-and-bolt assembly, FOMO-Dex reduces excessive contact forces compared with stiff control. A user study shows that operators collect more successful demonstration data per hour after brief practice. For policy learning, imitating the corrected actions improves card-picking success over imitating raw operator commands. Policies trained on FOMO-Dex demonstrations also achieve more rotation in nut-and-bolt manipulation and screwdriving than those trained on demonstrations collected with the stiff controller. Videos are shown on https://yingyuan0414.github.io/fomo-dex/ .",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-12T17:37:23Z",
-              "url": "https://arxiv.org/abs/2610.17161",
-              "pdf_url": "https://arxiv.org/pdf/2610.17161v1",
-              "comment": "Project page: https://yingyuan0414.github.io/fomo-dex/",
-              "figure_url": "https://arxiv.org/html/2610.17161v1/system-setup-fixed.png",
-              "figure_caption": "Figure 1 : System overview. A teleoperator or learned policy provides nominal arm and finger commands. FOMO-Dex uses feedback from the wrist force-torque sensor and the hand’s tactile and joint-torque sensors to adjust selected motion components before sending the commands to the robot.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://yingyuan0414.github.io/fomo-dex/"
-              }
             }
           ]
         },
@@ -1365,7 +1339,7 @@
           ]
         }
       ],
-      "total": 44
+      "total": 43
     },
     {
       "name": "Stanford",
@@ -2237,61 +2211,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.17748",
-              "title": "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation",
-              "authors": [
-                "Wensi Ai",
-                "Christopher Luey",
-                "Karthik Dharmarajan",
-                "Evans Han",
-                "Yunfan Jiang",
-                "Stef Ren",
-                "Jianwen Xie",
-                "Jiajun Wu",
-                "Li Fei-Fei",
-                "Ruohan Zhang"
-              ],
-              "abstract": "Policies trained offline from teleoperated demonstrations can degrade outside their training distribution. This gap is particularly acute in long-horizon whole-body mobile manipulation, where long horizons amplify compounding errors and coordinated arm, torso, and base motion makes exhaustive demonstration coverage impractical. We introduce I3L, an integrated hardware and learning system that combines whole-body correction with iterative policy refinement to address this last-mile reliability gap. Its low-cost, open-source JoyLo+ interface uses policy-tracking leader arms and touch-triggered takeover to enable coordinated corrections across the body parts, while iterative deployment and retraining allow operators to target failures of the updated policy. We evaluate I3L across three robot embodiments and eight simulated and real-world tasks, including four long-horizon whole-body mobile manipulation tasks. Controlled simulation experiments show that four-round HG-DAgger achieves the highest final success on both tasks. Under this protocol, I3L improves autonomous success over the base policies by an average of 68.3 percentage points and achieves at least 90% success on every task, outperforming demonstration-only training by 35.6 percentage points on average with the same number of training trajectories. Averaged across tasks, takeover duration per episode decreases by 72% over four rounds. Together, these results show that I3L helps close the last-mile gap between offline training and reliable deployment and provides practical insights into collecting and using corrections for long-horizon whole-body mobile manipulation. Videos, visualizations, and appendix are at https://i-3l.github.io/.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-13T05:28:59Z",
-              "url": "https://arxiv.org/abs/2610.17748",
-              "pdf_url": "https://arxiv.org/pdf/2610.17748v2",
-              "comment": "Project website: https://i-3l.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.17748v2/figures/pull2.jpg",
-              "figure_caption": "Fig. 1: I3L combines interactive correction with iterative policy refinement. Left: 1) the policy approaches a failure, prompting the operator to take over with JoyLo+ and provide targeted corrections, 2) the operator uses JoyLo+ to take over during autonomous execution. Center: corrections are aggr",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://i-3l.github.io/"
-              }
-            },
-            {
-              "id": "2610.17746",
-              "title": "The Human--VLA Communication Gap: What Humans Leave Implicit and What Policies Cannot Recover",
-              "authors": [
-                "Yiqing Xu",
-                "Jiajun Wu"
-              ],
-              "abstract": "A robot may know how to perform a task yet fail when a human asks for it naturally. We study this human--VLA communication gap by separating an information gap, where task semantics, grounding, or event structure remain unresolved, from a residual execution gap, where even a fully specified task depends on how it is organized and invoked. To do this, we characterize how people naturally express demonstrated objectives and evaluate controlled variants of the same physical tasks, with detailed analysis on $π_{0.5}$ and consistent trends on $π_0$-FAST and Cosmos3-Edge. Our study reveals that humans increasingly compress instructions as tasks grow, relying more on contextual grounding and implicit execution structure. Current policies are misaligned with this behavior: they tolerate grounding dependence relatively well, but struggle when task semantics or event structure must be reconstructed. Even after the information gap is resolved, execution remains sensitive to command granularity and invocation state. These findings identify concrete targets for human-centered policy learning and interfaces that better bridge natural human objectives to robot behavior. Project website: https://commgap.github.io/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-13T05:25:17Z",
-              "url": "https://arxiv.org/abs/2610.17746",
-              "pdf_url": "https://arxiv.org/pdf/2610.17746v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.17746v1/main_figure.png",
-              "figure_caption": "Fig. 1: Human–VLA communication gap. For the same physical task, human specifications vary in task content, reference, and composition, producing substantially different VLA performance (top). We separate this mismatch into an information gap , where task semantics, grounding, or event structure rem",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://commgap.github.io/"
-              }
             }
           ]
         },
@@ -3066,43 +2985,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.17748",
-              "title": "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation",
-              "authors": [
-                "Wensi Ai",
-                "Christopher Luey",
-                "Karthik Dharmarajan",
-                "Evans Han",
-                "Yunfan Jiang",
-                "Stef Ren",
-                "Jianwen Xie",
-                "Jiajun Wu",
-                "Li Fei-Fei",
-                "Ruohan Zhang"
-              ],
-              "abstract": "Policies trained offline from teleoperated demonstrations can degrade outside their training distribution. This gap is particularly acute in long-horizon whole-body mobile manipulation, where long horizons amplify compounding errors and coordinated arm, torso, and base motion makes exhaustive demonstration coverage impractical. We introduce I3L, an integrated hardware and learning system that combines whole-body correction with iterative policy refinement to address this last-mile reliability gap. Its low-cost, open-source JoyLo+ interface uses policy-tracking leader arms and touch-triggered takeover to enable coordinated corrections across the body parts, while iterative deployment and retraining allow operators to target failures of the updated policy. We evaluate I3L across three robot embodiments and eight simulated and real-world tasks, including four long-horizon whole-body mobile manipulation tasks. Controlled simulation experiments show that four-round HG-DAgger achieves the highest final success on both tasks. Under this protocol, I3L improves autonomous success over the base policies by an average of 68.3 percentage points and achieves at least 90% success on every task, outperforming demonstration-only training by 35.6 percentage points on average with the same number of training trajectories. Averaged across tasks, takeover duration per episode decreases by 72% over four rounds. Together, these results show that I3L helps close the last-mile gap between offline training and reliable deployment and provides practical insights into collecting and using corrections for long-horizon whole-body mobile manipulation. Videos, visualizations, and appendix are at https://i-3l.github.io/.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-13T05:28:59Z",
-              "url": "https://arxiv.org/abs/2610.17748",
-              "pdf_url": "https://arxiv.org/pdf/2610.17748v2",
-              "comment": "Project website: https://i-3l.github.io/",
-              "figure_url": "https://arxiv.org/html/2610.17748v2/figures/pull2.jpg",
-              "figure_caption": "Fig. 1: I3L combines interactive correction with iterative policy refinement. Left: 1) the policy approaches a failure, prompting the operator to take over with JoyLo+ and provide targeted corrections, 2) the operator uses JoyLo+ to take over during autonomous execution. Center: corrections are aggr",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://i-3l.github.io/"
-              }
             }
           ]
         }
       ],
-      "total": 51
+      "total": 48
     },
     {
       "name": "Carnegie Mellon University",
@@ -4592,39 +4479,6 @@
               "links": {
                 "project": "https://id-wm.github.io"
               }
-            },
-            {
-              "id": "2610.18711",
-              "title": "Steertuning Policies from a Few Human Videos",
-              "authors": [
-                "Billy Yan",
-                "Isaac Tu",
-                "Kelly Lee",
-                "Blake Chang",
-                "Kenny Ma",
-                "Kanad Patel",
-                "Dhawal Kabra",
-                "Neer Patel",
-                "Kevin Wu",
-                "Lerrel Pinto",
-                "Irmak Guzey"
-              ],
-              "abstract": "Current recipes for robot learning require massive amounts of robot demonstrations to obtain robust and adaptive policies. In this work, we introduce Steertuning, a system that enables robots to learn new tasks in new environments from 5 human demonstrations in under 5 Steertuning consists of two parts. (1) We pretrain a 400M-parameter diffusion policy on our egocentric human dataset, which consists of 100 hours of densely annotated random interactions. This pretraining makes Steertuning robust to background differences and enables spatial and object generalization when deployed on new tasks. (2) Given 5 demonstrations of a new task, we finetune our model for only 2 minutes (2000 training updates) and steer the policy's actions during reverse sampling using the demonstration whose observation is closest to that of the deployment environment. Together with a carefully designed data processing pipeline for embodiment transfer, this enables Steertuning to achieve a 71% success rate across 12 tasks in 12 new environments, ranging from lab settings to kitchens in new homes. The entire process, from data collection for a new task to robot policy deployment, takes less than 5 minutes. Our full dataset, model weights, codebase, and robot videos will be made available at our website: https://steertuning.github.io.",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-13T16:55:32Z",
-              "url": "https://arxiv.org/abs/2610.18711",
-              "pdf_url": "https://arxiv.org/pdf/2610.18711v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.18711v1/architecture.png",
-              "figure_caption": "Figure 2: Policy. Our architecture and action steering mechanism. The policy takes four modalities as input: a point cloud, the manipulated-object mask, the fingertip locations of both hands (10 3D points) in the anchor frame, and a text description of the task. Each modality is passed through its o",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://steertuning.github.io"
-              }
             }
           ]
         },
@@ -5265,7 +5119,7 @@
           ]
         }
       ],
-      "total": 21
+      "total": 20
     },
     {
       "name": "University of Washington",
@@ -6716,32 +6570,6 @@
               "links": {
                 "project": "https://leggedrobotics.github.io/rubik-skills/"
               }
-            },
-            {
-              "id": "2610.18147",
-              "title": "Walk Like This: Stylized Locomotion for Physics-Based Characters through Example-Driven Diffusion",
-              "authors": [
-                "Joshua Aurand",
-                "Agon Serifi",
-                "Sammy Christen",
-                "Ruben Grandia",
-                "Espen Knoop",
-                "Marco Hutter",
-                "Moritz Bächer"
-              ],
-              "abstract": "We present a real-time framework for expressive legged locomotion that enables independent control over velocity and style. Unlike existing data-driven controllers, which typically require explicit style labels for training, our method efficiently leverages large-scale unstructured motion data and generalizes to unseen styles. We disentangle style from functional locomotion through a tailored sampling strategy used to train a style encoder whose output conditions an autoregressive diffusion model. During inference, the user provides a style reference clip and a joystick velocity command. The diffusion model then generates a kinematic reference tracked by a reinforcement learning controller. To improve user controllability and stylization strength, we propose an attention biasing mechanism and a velocity command correction strategy. We demonstrate our method on a physics-based humanoid character in simulation and on a physical robot, showcasing robust real-time control and continuous style modulation. The results can be best seen in our supplemental video (https://www.youtube.com/watch?v=roFnS6N7nJ4).",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-13T10:53:25Z",
-              "url": "https://arxiv.org/abs/2610.18147",
-              "pdf_url": "https://arxiv.org/pdf/2610.18147v1",
-              "comment": "CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2610.18147v1/teaser-clean_recolored-2_compressed.png",
-              "figure_caption": "Figure 1: We introduce a real-time controller for physics-based characters that lets users steer the character with joystick commands while conditioning on style from unseen examples of arbitrary duration and various sources (e.g., MoCap, video).",
-              "figure_source": "html",
-              "video_url": "https://www.youtube.com/watch?v=roFnS6N7nJ4",
-              "links": {}
             }
           ]
         },
@@ -7250,7 +7078,7 @@
           ]
         }
       ],
-      "total": 40
+      "total": 39
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -8927,31 +8755,6 @@
               "links": {
                 "project": "https://ctp-robotics.github.io/project_page"
               }
-            },
-            {
-              "id": "2610.18374",
-              "title": "SchemaPose: RGB-Based Category-Level Pose Estimation with Parametric Category Schema",
-              "authors": [
-                "Shuang Wu",
-                "Jiude Wei",
-                "Cewu Lu",
-                "Jianhua Sun"
-              ],
-              "abstract": "RGB-based category-level 9D pose estimation remains highly challenging because a monocular system must generalize across unseen object instances while jointly inferring 3D translation, 3D rotation, and 3D size. Unlike instance-level pose estimation, the category-level setting requires the network to learn both what is shared across objects within a category and how individual instances vary in structure. This challenge is amplified in the RGB-only setting, where pose cues, category-level commonality, and instance-specific variation are entangled in appearance without direct geometric constraints, making it difficult for existing frameworks to learn a representation that is truly aligned with the category-level estimation objective. To address this problem, we propose SchemaPose, a schema-guided framework for RGB-based category-level pose estimation. SchemaPose equips the estimation pipeline with an explicit parametric schema for modeling category-level regularities together with structured instance variation, and uses the inferred schema variables to guide pose-related prediction in an end-to-end query-based framework. The same formulation also supports template instantiation, synthetic annotation, and pose learning within a unified framework. Experiments on synthetic and real data show that SchemaPose achieves state-of-the-art performance among RGB-based methods for category-level 9D pose estimation.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-10-13T13:29:04Z",
-              "url": "https://arxiv.org/abs/2610.18374",
-              "pdf_url": "https://arxiv.org/pdf/2610.18374v1",
-              "comment": "Accepted at NeurIPS 2026. Project page: https://souglad21.github.io/SchemaPose/",
-              "figure_url": "https://arxiv.org/html/2610.18374v1/figure1_050720.png",
-              "figure_caption": "Figure 1: Overview of the parametric category schema, compact representation, and data generation pipeline. (a) Parametric Category Schema. For category c c , the schema comprises discrete part choices d c d_{c} and continuous geometric parameters x c x_{c} , which define a valid object structure vi",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://souglad21.github.io/SchemaPose/"
-              }
             }
           ]
         },
@@ -9084,7 +8887,7 @@
           ]
         }
       ],
-      "total": 58
+      "total": 57
     },
     {
       "name": "工业界研究团队",
@@ -9709,38 +9512,11 @@
               "links": {
                 "project": "https://worldoracle-benchmark.github.io/"
               }
-            },
-            {
-              "id": "2610.17593",
-              "title": "Training Generalist Navigation Policies via Action Self-Distillation",
-              "authors": [
-                "Bowen Feng",
-                "Keqin Wang",
-                "Yulong Yang",
-                "Amogh Joshi",
-                "Christine Allen-Blanchette",
-                "Dhruv Shah",
-                "Felix Heide"
-              ],
-              "abstract": "Language provides a natural interface for humans to specify and reason about goals, but training language-conditioned robotic policies and reasoning typically requires expensive manual annotations. We propose Action Self-Distillation (ASD), a method for learning language-conditioned reasoning for robotic navigation without human-annotated language or reasoning labels. ASD uses an open-source VLM, which contains broad world knowledge and reasoning capabilities, as both a teacher network and a student policy. During training, the self-teacher receives privileged trajectory feedback and infers the underlying navigation goal together with goal-oriented reasoning. The student is then trained to condition on the inferred navigation goal, predict future ego-frame trajectory, and provide a description of the scene semantics, plan, and reasoning, from onboard observations alone. Across 13 challenging indoor and outdoor real-world navigation tasks, our method improves success rate over the strongest baseline by $30%$ in indoor settings, $30%$ on multi-stage tasks, and achieves $95%$ success rate on outdoor tasks, validating that privileged trajectory feedback can enable self-distillation for scalable generalist navigation policies without human annotations.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-10-13T02:11:39Z",
-              "url": "https://arxiv.org/abs/2610.17593",
-              "pdf_url": "https://arxiv.org/pdf/2610.17593v1",
-              "comment": "Accepted to the 10th Conference on Robot Learning (CoRL 2026)",
-              "figure_url": "https://arxiv.org/html/2610.17593v1/ASD_MotivationCartoon_V4.png",
-              "figure_caption": "Figure 1: Action self-distillation. The self-teacher uses privileged ground-truth trajectory feedback to extract scene semantics, infer a language goal, and generate reasoning traces explaining the demonstrated behavior. Blue arrows denote the feedback-conditioned information flow to the self-teache",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 11
+      "total": 10
     }
   ]
 }
