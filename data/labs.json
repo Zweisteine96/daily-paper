@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T08:14:05+00:00",
-  "day": "2026-12-03",
+  "updated": "2026-12-04T15:18:47+00:00",
+  "day": "2026-12-04",
   "days_back": 45,
-  "total": 257,
+  "total": 259,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -607,44 +607,39 @@
               "links": {
                 "project": "https://supermimic.github.io"
               }
-            },
-            {
-              "id": "2610.25988",
-              "title": "SSIO: Self-Supervised Inertial Odometry",
-              "authors": [
-                "Yuheng Qiu",
-                "Yutian Chen",
-                "Carlton Cort",
-                "Weison Huang",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Rocky Duan",
-                "Koushil Sreenath",
-                "C. Karen Liu",
-                "Carmelo Sferrazza",
-                "Junyi Geng",
-                "Sebastian Scherer",
-                "Guanya Shi"
-              ],
-              "abstract": "Learning inertial odometry for a new platform usually requires ground-truth trajectories. We show that an inertial odometry model can instead be trained from scratch by a myopic teacher that integrates the IMU over each short window independently, a scheme we call integration self-supervision. Interestingly, although supervised only by short-window velocity changes, the student learns to directly predict velocity, and does so more accurately than its integration teacher. Pose graph distillation then refines the model with sequence-consistent targets from a pose graph over many windows. Training on a new platform therefore no longer requires collecting ground-truth trajectories, but only calibrating the IMU and recording data during normal operation. Across six datasets spanning pedestrians, drones, quadrupeds, and a humanoid, the same recipe with no velocity or position labels trains models that come within 0.07~m/s average velocity error of a same-architecture supervised baseline.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-19T08:14:43Z",
-              "url": "https://arxiv.org/abs/2610.25988",
-              "pdf_url": "https://arxiv.org/pdf/2610.25988v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.25988v2/fig2_slide2_variants.png",
-              "figure_caption": "Fig. 2 : Integration Self-Supervision trains the motion network to match the body-frame velocity change predicted by the frozen integration teacher under a squared velocity-change loss, supervising only the velocity mean. Pose Graph Distillation (PGD) builds a full-sequence pose graph from the teach",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "Ken Goldberg",
           "papers": [
+            {
+              "id": "2612.06252",
+              "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+              "authors": [
+                "Xinyue Zhu",
+                "Shuangyu Xie",
+                "Kaiyuan Chen",
+                "Uksang Yoo",
+                "Yuke Zhu",
+                "Linxi Fan",
+                "Spencer Huang",
+                "Ken Goldberg"
+              ],
+              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-03T18:43:37Z",
+              "url": "https://arxiv.org/abs/2612.06252",
+              "pdf_url": "https://arxiv.org/pdf/2612.06252v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.06252v1/fig_learnability_v6.png",
+              "figure_caption": "Figure 2: The Teacher–Student Performance Gap. For each of four tasks, four different coding agents each wrote privileged code (blue), and all four programs succeed on at least 97% of scenes, yet the success rates of policies trained on 1,000 demonstrations from each (orange) differ widely. Success ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.04362",
               "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -953,6 +948,28 @@
         {
           "name": "Jitendra Malik",
           "papers": [
+            {
+              "id": "2612.04681",
+              "title": "Remembering Faces for Long-Range Human Tracking",
+              "authors": [
+                "Václav Knapp",
+                "Neerja Thakkar",
+                "Jitendra Malik"
+              ],
+              "abstract": "Multi-person tracking in long, edited video is a problem of identity rather than motion. Modern trackers propagate identities through spatiotemporal continuity, and do so well; but every shot boundary and every long absence severs that thread, and the tracker must then answer not where a person will be, but who they are. We present PHALP++, an extension of the PHALP 3D human tracker with three additions: a face identity cue in the association cost; a persistent per-identity memory of the clearest faces and the most recent body appearances; and a memory decision stage, invoked at shot boundaries and re-identifications, in which a learned reader weighs the whole memory of every candidate while a transparent rule bounds which links it may make. On a TV series and two feature films, PHALP++ keeps identities far more consistently than recent end-to-end trackers (strict IDF1 77.8 vs. 30.9 on The Big Bang Theory, 78.2 vs. 59.1 on Hannah and Her Sisters, 36.1 vs. 12.1 on Titanic), exceeds a SAM 3 oracle prompted with ground-truth identities on two of the three, and remains the best non-oracle method on PoseTrack21.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-02T22:05:34Z",
+              "url": "https://arxiv.org/abs/2612.04681",
+              "pdf_url": "https://arxiv.org/pdf/2612.04681v1",
+              "comment": "35 pages (10 main + 25 supplementary), 14 figures, 18 tables",
+              "figure_url": "https://arxiv.org/html/2612.04681v1/method_intra_shot.png",
+              "figure_caption": "Figure 2 : Intra-shot association. Within a shot, every track (A, B; frame t − 1 t-1 ) is compared with every detection of frame t t (1, 2) by PHALP’s cost over appearance, pose, location and nearness, times a bounded face factor computed against the track’s face memory ( Eqs. 2 to 3 ), and the Hung",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.04362",
               "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -1342,44 +1359,38 @@
               "links": {
                 "project": "https://supermimic.github.io"
               }
-            },
-            {
-              "id": "2610.25988",
-              "title": "SSIO: Self-Supervised Inertial Odometry",
-              "authors": [
-                "Yuheng Qiu",
-                "Yutian Chen",
-                "Carlton Cort",
-                "Weison Huang",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Rocky Duan",
-                "Koushil Sreenath",
-                "C. Karen Liu",
-                "Carmelo Sferrazza",
-                "Junyi Geng",
-                "Sebastian Scherer",
-                "Guanya Shi"
-              ],
-              "abstract": "Learning inertial odometry for a new platform usually requires ground-truth trajectories. We show that an inertial odometry model can instead be trained from scratch by a myopic teacher that integrates the IMU over each short window independently, a scheme we call integration self-supervision. Interestingly, although supervised only by short-window velocity changes, the student learns to directly predict velocity, and does so more accurately than its integration teacher. Pose graph distillation then refines the model with sequence-consistent targets from a pose graph over many windows. Training on a new platform therefore no longer requires collecting ground-truth trajectories, but only calibrating the IMU and recording data during normal operation. Across six datasets spanning pedestrians, drones, quadrupeds, and a humanoid, the same recipe with no velocity or position labels trains models that come within 0.07~m/s average velocity error of a same-architecture supervised baseline.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-19T08:14:43Z",
-              "url": "https://arxiv.org/abs/2610.25988",
-              "pdf_url": "https://arxiv.org/pdf/2610.25988v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.25988v2/fig2_slide2_variants.png",
-              "figure_caption": "Fig. 2 : Integration Self-Supervision trains the motion network to match the body-frame velocity change predicted by the frozen integration teacher under a squared velocity-change loss, supervising only the velocity mean. Pose Graph Distillation (PGD) builds a full-sequence pose graph from the teach",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "Trevor Darrell",
           "papers": [
+            {
+              "id": "2612.04778",
+              "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+              "authors": [
+                "Bomin Wei",
+                "Junwei Yu",
+                "Yiming Qin",
+                "Konstantinos Kallidromitis",
+                "Jiaxin Ge",
+                "Trevor Darrell",
+                "XuDong Wang"
+              ],
+              "abstract": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to improve perceptual reasoning while preserving the analytical strengths of textual CoT. The model begins with a visual summary of the scene and generates object-level visual latents as it refers to individual objects in the text. During supervised warm-up, we distill knowledge from three frozen vision experts into these latents. DINOv2 and Depth Anything V2 supervise scene semantics and depth, respectively, while SAM 3 provides instance-level supervision for localizing individual objects. To encourage the model to use its visual latents, we block direct attention from text tokens to image patches on a random subset of warm-up examples. We then post-train CoMT with reinforcement learning (RL). The sequence-level reward includes depth and object-grounding terms only for correctly answered natural-image questions, while on-policy distillation from a text-only teacher guides the textual reasoning steps on math and chart questions. Across 16 multimodal benchmarks, CoMT outperforms CoVT-4B by 4.8 points on average. Compared with Vero, a text-only RL baseline trained from the same base model on the same RL data, CoMT improves average accuracy on perception-centric benchmarks by 2.0 points and maintains comparable average scores on text reasoning-centric benchmarks.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-03T01:01:40Z",
+              "url": "https://arxiv.org/abs/2612.04778",
+              "pdf_url": "https://arxiv.org/pdf/2612.04778v1",
+              "comment": "20 pages, including references and appendix",
+              "figure_url": "https://arxiv.org/html/2612.04778v1/comt_v2_7.png",
+              "figure_caption": "Figure 2 : Two-stage training of CoMT for interleaved visual and textual reasoning. Top: supervised fine-tuning warm-up stage. Each group of visual tokens is decoded and supervised against targets from a frozen vision expert, while text tokens are trained with ℒ CE \\mathcal{L}_{\\mathrm{CE}} . At inf",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.03329",
               "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
@@ -1503,6 +1514,39 @@
               }
             },
             {
+              "id": "2612.04415",
+              "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+              "authors": [
+                "Junwei Yu",
+                "Tsung-Han Wu",
+                "Zirui Wang",
+                "Fangzhou Zhao",
+                "Guanyou Li",
+                "Joseph E. Gonzalez",
+                "Adam Yala",
+                "David M. Chan",
+                "XuDong Wang",
+                "Trevor Darrell"
+              ],
+              "abstract": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the planner requires no privileged world-state information at inference. Our framework supports a wide range of low-level policies, including symbolic skill executors, VLAs, and WAMs. Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat. It also transfers across low-level policies from $π_{0.5}$ to Cosmos3-Nano-Policy without further training.",
+              "categories": [
+                "cs.RO",
+                "cs.CV",
+                "cs.LG"
+              ],
+              "published": "2026-12-01T18:57:16Z",
+              "url": "https://arxiv.org/abs/2612.04415",
+              "pdf_url": "https://arxiv.org/pdf/2612.04415v1",
+              "comment": "23 pages, 9 figures, 14 tables. Project page: https://InSync-robotics.github.io",
+              "figure_url": "https://arxiv.org/html/2612.04415v1/insync_fig1_overview.png",
+              "figure_caption": "Figure 1 : I n S y n c aligns System 2 planning with System 1 execution. (a) In a dual-system agentic robotic learning, the System 2 VLM planner issues a command at each turn, and the System 1 low-level policy executes it. I n S y n c trains the planner with turn-level rewards that penalize misalign",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://InSync-robotics.github.io"
+              }
+            },
+            {
               "id": "2612.01503",
               "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
               "authors": [
@@ -1606,7 +1650,7 @@
               ],
               "published": "2026-11-25T08:28:00Z",
               "url": "https://arxiv.org/abs/2611.33963",
-              "pdf_url": "https://arxiv.org/pdf/2611.33963v1",
+              "pdf_url": "https://arxiv.org/pdf/2611.33963v2",
               "comment": "Project page: https://headlight-wam.github.io/",
               "figure_url": "https://arxiv.org/html/2611.33963v1/method_overview.png",
               "figure_caption": "Figure 2 : Overview of HeadLight. (1) We identify Next-Interaction Heads by their selective reliance on upcoming interaction targets over control tokens, and Motion Heads by the alignment of cross-frame attention with optical flow. (2) Ablating these heads causes distinct failures: missed grasps and",
@@ -1713,44 +1757,11 @@
               "links": {
                 "project": "https://agentic-wam.github.io/"
               }
-            },
-            {
-              "id": "2610.26845",
-              "title": "Train An Imaginative Agent",
-              "authors": [
-                "Jiaxin Ge",
-                "Junyi Zhang",
-                "Tianning Chai",
-                "Hanjun Yoo",
-                "Chenyang Wang",
-                "Xiuyu Li",
-                "Weijia Shi",
-                "XuDong Wang",
-                "Sewon Min",
-                "Luke Zettlemoyer",
-                "Trevor Darrell",
-                "Haiwen Feng"
-              ],
-              "abstract": "A seemingly reasonable push in Sokoban can make the puzzle unsolvable. To avoid such mistakes, an agent has to anticipate the consequences of its actions before execution, especially when feedback from the real environment is sparse or actions are irreversible. We introduce Agentic Imagination (Agima), a training framework that trains an agent to imagine before acting, i.e. to be imaginative. Agima trains a single omni model to propose actions, generate images of their outcomes, and then reason over these imagined futures to decide what to execute in the real environment. Rather than committing to a single plan, the agent can simulate a sequence of actions, explore alternatives, and compare possible futures. We first use supervised fine-tuning (SFT) to unify policy and world modeling within a single omni model. This enables the agent to predict future outcomes and perform basic forms of imagination, such as forward thinking and counterfactual branching. We then use agentic reinforcement learning (RL) to teach the agent to reason with its imagined futures and use them effectively for planning. Across four environments spanning Maze2D, Sokoban, Pacman, and PushT, Agima generalizes to harder settings unseen during training. Trained with SFT alone on two-box Sokoban, Agima solves 40% of four-box puzzles while seeing the real board only once every five moves, compared with an action-only planner that only solves 2%. After RL, new behaviors emerge in how Agima uses its imagination: it learns a new unified format that was unseen during the SFT stage, learns to conduct forward thinking only when necessary, and branches more frequently at critical decision points. An agent that can picture where its actions lead can learn when and where to look ahead, that is, to plan. Project page: https://agima.net/.",
-              "categories": [
-                "cs.AI"
-              ],
-              "published": "2026-10-19T17:59:12Z",
-              "url": "https://arxiv.org/abs/2610.26845",
-              "pdf_url": "https://arxiv.org/pdf/2610.26845v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.26845v1/fig1_agima_notation_v11.png",
-              "figure_caption": "Figure 1: Planning with agentic imagination. (a) A conventional agent receives feedback only after acting in the environment. (b) Agima uses a single model to propose actions and predict the consequences of them. Each prediction serves as an internal observation for the next decision. (c) Planning w",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://agima.net/"
-              }
             }
           ]
         }
       ],
-      "total": 47
+      "total": 48
     },
     {
       "name": "Stanford",
@@ -2816,36 +2827,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.26863",
-              "title": "Text-to-Image Generative Modeling Without Language Pretraining",
-              "authors": [
-                "Keshigeyan Chandrasegaran",
-                "Yue Zhao",
-                "Armin W. Thomas",
-                "Ehsan Adeli",
-                "Jiajun Wu",
-                "Juan Carlos Niebles",
-                "Li Fei-Fei",
-                "Michael Poli"
-              ],
-              "abstract": "Modern text-to-image (T2I) systems use internet-scale language pretraining for text-conditioned image generation. We ask whether language pretraining is necessary for strong T2I generation. We introduce Halcyon, a family of early-fusion multimodal autoregressive models pretrained entirely from scratch on GPIC, a dataset of 100M image-text pairs. Halcyon-0.52B outperforms LlamaGen-XL/8 (48.0 vs. 63.3 gFD) with 18.2$\\times$ less pretraining compute. Further, Halcyon-1.6B outperforms JiT-T2I-XXL/8++ (35.3 vs. 41.0 gFD) with 275$\\times$ less pretraining compute. Controlled experiments show that text-only pretraining does not improve T2I generation. Halcyon also learns image captioning by replacing caption dropout with I2T supervision, maintaining competitive T2I generation quality under the same pretraining budget. We show that strong T2I systems can be trained from scratch without internet-scale language pretraining. Code and models are available at https://cs.stanford.edu/~keshik/halcyon",
-              "categories": [
-                "cs.LG",
-                "cs.CV"
-              ],
-              "published": "2026-10-19T17:59:59Z",
-              "url": "https://arxiv.org/abs/2610.26863",
-              "pdf_url": "https://arxiv.org/pdf/2610.26863v2",
-              "comment": "27 pages; Project website: https://cs.stanford.edu/~keshik/halcyon",
-              "figure_url": "https://arxiv.org/html/2610.26863v2/fig1_release_v2.png",
-              "figure_caption": "Figure 1: Text-to-image generation without internet-scale language pretraining. Left: Generation quality on GPIC ( Chandrasegaran et al., 2026 ) (gFD, log scale) vs. total pretraining FLOPs required to build each T2I system, including language model, image tokenizer, and image generator pretraining.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://cs.stanford.edu/~keshik/halcyon"
-              }
             }
           ]
         },
@@ -3110,38 +3091,6 @@
               "links": {
                 "project": "https://bingaochen.github.io/Astra-on-RoboMME/"
               }
-            },
-            {
-              "id": "2610.25988",
-              "title": "SSIO: Self-Supervised Inertial Odometry",
-              "authors": [
-                "Yuheng Qiu",
-                "Yutian Chen",
-                "Carlton Cort",
-                "Weison Huang",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Rocky Duan",
-                "Koushil Sreenath",
-                "C. Karen Liu",
-                "Carmelo Sferrazza",
-                "Junyi Geng",
-                "Sebastian Scherer",
-                "Guanya Shi"
-              ],
-              "abstract": "Learning inertial odometry for a new platform usually requires ground-truth trajectories. We show that an inertial odometry model can instead be trained from scratch by a myopic teacher that integrates the IMU over each short window independently, a scheme we call integration self-supervision. Interestingly, although supervised only by short-window velocity changes, the student learns to directly predict velocity, and does so more accurately than its integration teacher. Pose graph distillation then refines the model with sequence-consistent targets from a pose graph over many windows. Training on a new platform therefore no longer requires collecting ground-truth trajectories, but only calibrating the IMU and recording data during normal operation. Across six datasets spanning pedestrians, drones, quadrupeds, and a humanoid, the same recipe with no velocity or position labels trains models that come within 0.07~m/s average velocity error of a same-architecture supervised baseline.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-19T08:14:43Z",
-              "url": "https://arxiv.org/abs/2610.25988",
-              "pdf_url": "https://arxiv.org/pdf/2610.25988v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.25988v2/fig2_slide2_variants.png",
-              "figure_caption": "Fig. 2 : Integration Self-Supervision trains the motion network to match the body-frame velocity change predicted by the frozen integration teacher under a squared velocity-change loss, supervising only the velocity mean. Pose Graph Distillation (PGD) builds a full-sequence pose graph from the teach",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -3308,6 +3257,29 @@
         {
           "name": "Li Fei-Fei",
           "papers": [
+            {
+              "id": "2612.04585",
+              "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+              "authors": [
+                "Tiange Xiang",
+                "Kristine Lu",
+                "Ehsan Adeli",
+                "Li Fei-Fei"
+              ],
+              "abstract": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need is a better method to bring it out. In this research, we find that a good probing method can be as simple as modulating layer feature outputs while keeping all pretrained weights frozen. With guidance from even a single visual demonstration pair at test time, pretrained generators can be steered toward the desired output distribution. We create Generalist Vision Bench, collecting thirteen established vision tasks scored from 0% (copying the input) to 100% (ground truth). Our experiments show that with only 16 randomly chosen demonstration pairs, the average performance of six pretrained generators rises from 20% to 55% on validation and from 23% to 57% on test (17,511 queries). This simple probe also reveals interesting properties, including shared task structure and the ability to predict heavy fine-tuning rankings. Its potential is further validated on additional official vision benchmarks and more challenging tasks within and beyond vision tasks.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-02T20:07:05Z",
+              "url": "https://arxiv.org/abs/2612.04585",
+              "pdf_url": "https://arxiv.org/pdf/2612.04585v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.04585v1/teaser5.png",
+              "figure_caption": "Figure 1 : Probing a frozen image generator with paired visual demonstrations to approach universal vision tasks. In this example, with language instructions alone, native editing misinterprets the instance-segmentation task. We hypothesize that the pretrained generator is already capable of such a ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2611.39251",
               "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
@@ -3521,41 +3493,11 @@
               "links": {
                 "project": "https://arielchen07.github.io/behavior-spatial/"
               }
-            },
-            {
-              "id": "2610.26863",
-              "title": "Text-to-Image Generative Modeling Without Language Pretraining",
-              "authors": [
-                "Keshigeyan Chandrasegaran",
-                "Yue Zhao",
-                "Armin W. Thomas",
-                "Ehsan Adeli",
-                "Jiajun Wu",
-                "Juan Carlos Niebles",
-                "Li Fei-Fei",
-                "Michael Poli"
-              ],
-              "abstract": "Modern text-to-image (T2I) systems use internet-scale language pretraining for text-conditioned image generation. We ask whether language pretraining is necessary for strong T2I generation. We introduce Halcyon, a family of early-fusion multimodal autoregressive models pretrained entirely from scratch on GPIC, a dataset of 100M image-text pairs. Halcyon-0.52B outperforms LlamaGen-XL/8 (48.0 vs. 63.3 gFD) with 18.2$\\times$ less pretraining compute. Further, Halcyon-1.6B outperforms JiT-T2I-XXL/8++ (35.3 vs. 41.0 gFD) with 275$\\times$ less pretraining compute. Controlled experiments show that text-only pretraining does not improve T2I generation. Halcyon also learns image captioning by replacing caption dropout with I2T supervision, maintaining competitive T2I generation quality under the same pretraining budget. We show that strong T2I systems can be trained from scratch without internet-scale language pretraining. Code and models are available at https://cs.stanford.edu/~keshik/halcyon",
-              "categories": [
-                "cs.LG",
-                "cs.CV"
-              ],
-              "published": "2026-10-19T17:59:59Z",
-              "url": "https://arxiv.org/abs/2610.26863",
-              "pdf_url": "https://arxiv.org/pdf/2610.26863v2",
-              "comment": "27 pages; Project website: https://cs.stanford.edu/~keshik/halcyon",
-              "figure_url": "https://arxiv.org/html/2610.26863v2/fig1_release_v2.png",
-              "figure_caption": "Figure 1: Text-to-image generation without internet-scale language pretraining. Left: Generation quality on GPIC ( Chandrasegaran et al., 2026 ) (gFD, log scale) vs. total pretraining FLOPs required to build each T2I system, including language model, image tokenizer, and image generator pretraining.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://cs.stanford.edu/~keshik/halcyon"
-              }
             }
           ]
         }
       ],
-      "total": 47
+      "total": 45
     },
     {
       "name": "Carnegie Mellon University",
@@ -4306,64 +4248,6 @@
               "links": {
                 "project": "https://amberxie88.github.io/dexport/"
               }
-            },
-            {
-              "id": "2610.27242",
-              "title": "EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation",
-              "authors": [
-                "Chaitanya Chawla",
-                "Kartik Sharma",
-                "Ananya Bal",
-                "Laszlo A. Jeni",
-                "Guanya Shi"
-              ],
-              "abstract": "Humanoid dexterous manipulation needs reference motions that are both semantically rich and kinematically feasible for the target robot. Text-conditioned hand-object interaction (HOI) generators supply diverse, language-specified demonstrations, but they synthesize motion in human (MANO) space. The embodiment gap is therefore deferred to post-hoc retargeting, where trajectories deployed on the robot can fail to maintain contact with objects and also degrade policy learning. Our key idea is that robot reachability should constrain the interaction trajectories while they are being generated. We present EmbodyHOI, which runs a differentiable inverse-kinematics (IK) solver for a specific humanoid embodiment inside the sampling loop of a frozen flow-matching HOI trajectory generator. We feed back gradients from the embodiment-aware IK solver into the HOI sampler and jointly optimize the position of the humanoid with respect to the object. Because guidance acts only at inference, one HOI trajectory generator trained on human hand poses transfers across humanoid embodiments without retraining. On ARCTIC trajectories with two contrasting humanoids (Unitree G1 and H1-2), our proposed guidance-based method cuts the retargeted wrist error from 8.9 cm to 0.6 cm while leaving text-to-HOI generation quality intact, and raises task success from 68% to 79% on 50 random G1 tasks and from 62% to 76% on a four-task H1-2 suite. Critically, cheaper alternatives for bridging the embodiment gap fail to beat EmbodyHOI. Post-hoc wrist refinement and compute-matched best-of-N selection both reach lower IK energy than our guidance yet train worse policies. For simulation results, see our website: https://embodyhoi.github.io/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-19T20:08:32Z",
-              "url": "https://arxiv.org/abs/2610.27242",
-              "pdf_url": "https://arxiv.org/pdf/2610.27242v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.27242v1/pipeline_icra_final.png",
-              "figure_caption": "Fig. 2: EmbodyHOI makes a frozen HOI generator embodiment-aware at inference. Inside every unmasking step of the masked autoregressive generator, a differentiable IK solve on the target humanoid scores the decoded wrist trajectories and places the robot’s base; the gradient of the resulting IK energ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://embodyhoi.github.io/"
-              }
-            },
-            {
-              "id": "2610.25988",
-              "title": "SSIO: Self-Supervised Inertial Odometry",
-              "authors": [
-                "Yuheng Qiu",
-                "Yutian Chen",
-                "Carlton Cort",
-                "Weison Huang",
-                "Shibo Zhao",
-                "Pieter Abbeel",
-                "Rocky Duan",
-                "Koushil Sreenath",
-                "C. Karen Liu",
-                "Carmelo Sferrazza",
-                "Junyi Geng",
-                "Sebastian Scherer",
-                "Guanya Shi"
-              ],
-              "abstract": "Learning inertial odometry for a new platform usually requires ground-truth trajectories. We show that an inertial odometry model can instead be trained from scratch by a myopic teacher that integrates the IMU over each short window independently, a scheme we call integration self-supervision. Interestingly, although supervised only by short-window velocity changes, the student learns to directly predict velocity, and does so more accurately than its integration teacher. Pose graph distillation then refines the model with sequence-consistent targets from a pose graph over many windows. Training on a new platform therefore no longer requires collecting ground-truth trajectories, but only calibrating the IMU and recording data during normal operation. Across six datasets spanning pedestrians, drones, quadrupeds, and a humanoid, the same recipe with no velocity or position labels trains models that come within 0.07~m/s average velocity error of a same-architecture supervised baseline.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-19T08:14:43Z",
-              "url": "https://arxiv.org/abs/2610.25988",
-              "pdf_url": "https://arxiv.org/pdf/2610.25988v2",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.25988v2/fig2_slide2_variants.png",
-              "figure_caption": "Fig. 2 : Integration Self-Supervision trains the motion network to match the body-frame velocity change predicted by the frozen integration teacher under a squared velocity-change loss, supervising only the velocity mean. Pose Graph Distillation (PGD) builds a full-sequence pose graph from the teach",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -4397,7 +4281,7 @@
           ]
         }
       ],
-      "total": 28
+      "total": 26
     },
     {
       "name": "MIT",
@@ -5152,6 +5036,30 @@
           "name": "Jia Deng",
           "papers": [
             {
+              "id": "2612.06251",
+              "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+              "authors": [
+                "Ijay Narang",
+                "Jia Deng"
+              ],
+              "abstract": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both training and inference. We additionally use the LIBERO-Spatial benchmark to study where narrow glimpses struggle. Code is available at https://github.com/ijay-narang/GlimpseBC.",
+              "categories": [
+                "cs.CV",
+                "cs.LG"
+              ],
+              "published": "2026-12-03T18:43:32Z",
+              "url": "https://arxiv.org/abs/2612.06251",
+              "pdf_url": "https://arxiv.org/pdf/2612.06251v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.06251v1/glimpsebc_visual_access.png",
+              "figure_caption": "Figure 1 : Global-view behavioral cloning versus glimpse-based control. Global-view BC processes full camera frames at each step. GlimpseBC instead observes local crops, using its glimpse history to select the next fixation ℓ t + 1 \\ell_{t+1} while predicting the control action a t a_{t} . The key c",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "code": "https://github.com/ijay-narang/GlimpseBC"
+              }
+            },
+            {
               "id": "2611.37278",
               "title": "Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space",
               "authors": [
@@ -5652,7 +5560,7 @@
           ]
         }
       ],
-      "total": 21
+      "total": 22
     },
     {
       "name": "University of Washington",
@@ -6268,6 +6176,33 @@
           "name": "Yuke Zhu",
           "papers": [
             {
+              "id": "2612.06252",
+              "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+              "authors": [
+                "Xinyue Zhu",
+                "Shuangyu Xie",
+                "Kaiyuan Chen",
+                "Uksang Yoo",
+                "Yuke Zhu",
+                "Linxi Fan",
+                "Spencer Huang",
+                "Ken Goldberg"
+              ],
+              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-03T18:43:37Z",
+              "url": "https://arxiv.org/abs/2612.06252",
+              "pdf_url": "https://arxiv.org/pdf/2612.06252v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.06252v1/fig_learnability_v6.png",
+              "figure_caption": "Figure 2: The Teacher–Student Performance Gap. For each of four tasks, four different coding agents each wrote privileged code (blue), and all four programs succeed on at least 97% of scenes, yet the success rates of policies trained on 1,000 demonstrations from each (orange) differ widely. Success ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2611.41502",
               "title": "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning",
               "authors": [
@@ -6734,7 +6669,7 @@
           ]
         }
       ],
-      "total": 20
+      "total": 21
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -7907,6 +7842,31 @@
           "name": "Yang Gao",
           "papers": [
             {
+              "id": "2612.05939",
+              "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+              "authors": [
+                "Ziwei Yan",
+                "Yunkai Dang",
+                "Tianyu Ding",
+                "Qi Fan",
+                "Wenbin Li",
+                "Yang Gao"
+              ],
+              "abstract": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Auditable Memory system that integrates interaction history into an evolving task state. Linked structures explicitly bind candidate answers to corresponding observations and verification records, while a memory agent proposes updates. Each agent receives these relations through a view tailored to its role, avoiding repeated reconstruction from mixed histories. This clarifies the current task state and next steps for each agent, making memory an active driver of multi-agent visual reasoning. We test our method on five high-resolution benchmarks. ESTA-Mem improves the baseline by 2.6 and 4.2 percentage points on V$^\\star$ and TreeBench, respectively, and outperforms the compared memory methods. Results show that memory organization itself matters, improving visual reasoning without stronger models or longer reasoning.",
+              "categories": [
+                "cs.AI"
+              ],
+              "published": "2026-12-03T15:42:09Z",
+              "url": "https://arxiv.org/abs/2612.05939",
+              "pdf_url": "https://arxiv.org/pdf/2612.05939v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.05939v1/figure2.png",
+              "figure_caption": "",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.03321",
               "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
               "authors": [
@@ -8618,33 +8578,6 @@
               "links": {
                 "project": "https://lyfeng001.github.io/Echo/"
               }
-            },
-            {
-              "id": "2610.26124",
-              "title": "Nash-MOPD: Optimizing Task Trade-offs in Multi-Teacher On-Policy Distillation",
-              "authors": [
-                "Siyuan Gan",
-                "Bo Yang",
-                "Linjian Meng",
-                "Boyan Wang",
-                "Xiaolong Qi",
-                "Jing Huo",
-                "Yang Gao"
-              ],
-              "abstract": "Multi-teacher on-policy distillation (MOPD) aggregates the capabilities of multiple domain-expert teachers into a single student model. However, all domains in MOPD share the student's finite budget of optimization steps and rollouts. Fixed uses constant domain sampling ratios based on corpus sizes; by contrast, D$^3$-MOPD adjusts the ratios using the teacher-student reverse-KL divergence and its recent decrease. However, favoring large recent decreases can direct more training toward domains that already improve quickly, while domains that improve more slowly may receive too few examples. To address inflexible allocation and the risk of giving insufficient training to domains that improve more slowly, we propose Nash-MOPD, an adaptive domain scheduler based on a local minimax game using existing reverse-KL statistics. The equilibrium maximizes the smallest predicted proportional reduction under the local model and gives more prompts to domains that need more examples for comparable improvement. Consequently, Nash-MOPD responds to changing learning progress and supports domains that improve more slowly without extra teacher queries or rollouts. At step 100, Nash-MOPD exceeds both baselines' final mathematics and code checkpoint scores on DeepSeek-R1-Distill-Qwen-1.5B and reaches Fixed's on Qwen3-8B-Base. Furthermore, it leads eight of nine reported metrics and is best or tied best on all six mathematics and code accuracy metrics, respectively.",
-              "categories": [
-                "cs.LG",
-                "cs.AI"
-              ],
-              "published": "2026-10-19T10:15:12Z",
-              "url": "https://arxiv.org/abs/2610.26124",
-              "pdf_url": "https://arxiv.org/pdf/2610.26124v1",
-              "comment": "",
-              "figure_url": "thumbs/2610.26124.jpg",
-              "figure_caption": "论文首页预览",
-              "figure_source": "pdf",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -9065,7 +8998,7 @@
                 "Jingbo Chen",
                 "Wei Yuan"
               ],
-              "abstract": "Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention head lowered the probability of the correct name, given the concept's definition, most for rare words while comprehension stayed intact, the frequency effect of SD, and made naming rely more on a cue giving the name's first two letters. Removing four attention heads impaired choosing which of two words goes with a probe word when the wrong word was close in meaning. Applied only where the model writes its answer, this lesion made misleading cues more costly while correct cues helped as before, the semantic control deficit of SA. Size-matched random lesions produced neither pattern. In an exploratory second model, Phi-3.5-MoE, sets with both effects emerged, although only its retrieval set matched the main model on the other tasks. The lesions missed the associative naming errors and larger cue benefit of SA, and only a lesion optimized toward a damaged semantic hub made the same concepts fail in naming and comprehension, the profile of lost knowledge, and then only weakly. In this model, word retrieval and semantic control depend on separable components, and a frequency effect and cue benefit can arise with intact knowledge. Failing the same concepts across tasks and gaining little from cues remain the candidate markers of lost knowledge.",
+              "abstract": "Semantic dementia (SD) and stroke-induced semantic aphasia (SA) impair the same semantic tasks with opposite clinical markers: SD impairs rare words most, whereas SA impairs choices against strong semantic distractors. Whether clinical markers separate lost conceptual knowledge from impaired access remains unresolved. We lesioned a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507) with no built-in division of labor, so we knew exactly what we damaged. Using only these two contrasts on screening items, we localized two disjoint component sets and evaluated sealed held-out items against matched random sets. Disabling seven late-layer experts and one attention head selectively lowered the probability of rare target names from definitions without detectable loss in word-to-definition comprehension, and increased reliance on initial-letter cues, consistent with impaired word retrieval rather than degraded concepts. Disabling four middle-layer attention heads selectively impaired choices against strong distractors and, where the model generates its answer, raised misleading-cue cost, barely changing valid-cue benefit, consistent with impaired response selection. An exploratory check on Phi-3.5-MoE reproduced the naming-versus-comprehension profile but not the choice profile. Neither lesion reproduced the larger cue benefit, associative naming errors, or contextual-diversity effect of SA, or the cross-task concept failure and poor cue recovery of SD. Among middle-layer lesions that impaired naming, only one optimized toward a shared conceptual store weakly induced cross-task failure, while cues still recovered naming. In this model, word retrieval and response selection emerge in separable components, a naming frequency effect and cue benefit arise without conceptual loss, and neither deficit produced cross-task failure with poor cue recovery.",
               "categories": [
                 "cs.CL",
                 "cs.LG",
@@ -9073,7 +9006,7 @@
               ],
               "published": "2026-11-03T02:16:07Z",
               "url": "https://arxiv.org/abs/2612.02466",
-              "pdf_url": "https://arxiv.org/pdf/2612.02466v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.02466v2",
               "comment": "28 pages, 5 figures, 1 table; supplementary material (36 pages) included as an ancillary file",
               "figure_url": "https://arxiv.org/html/2612.02466v1/Figure_1.png",
               "figure_caption": "Figure 1 : Study design. (1) Patients with semantic dementia (SD) and semantic aphasia (SA) differ in their markers. The two panels replot published case series: picture naming of high- and low-familiarity items (Jefferies & Lambon Ralph, 2006) and the share of naming failures rescued by a phonemic ",
@@ -9176,38 +9109,6 @@
               "comment": "WACV 2027",
               "figure_url": "https://arxiv.org/html/2610.33661v1/overview.png",
               "figure_caption": "Figure 1 : Tracking is not sensing in head-free thermal respiration monitoring. Left to right: synchronized thermal video and contact respiration provide paired observations; respiration related thermal cues are local and ROI sensitive; under head-free motion, visually successful CSRT tracking can s",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.26848",
-              "title": "Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy",
-              "authors": [
-                "Zekai Li",
-                "Jiayi Yu",
-                "Jinlu Zhang",
-                "Luyang Niu",
-                "Zekun Qi",
-                "Jun Zheng",
-                "Xuchuan Chen",
-                "Dairu Liu",
-                "Yintianrun Zhang",
-                "He Wang",
-                "Li Yi"
-              ],
-              "abstract": "In this paper, we systematically investigate the mechanisms, scaling behavior, and generalization of physical Recursive self-improvement. We introduce PhysRSI-eval to quantify physical RSI through a five-axis metric: First-Attempt Performance, Efficiency, Success, Budget and Improvement from failure. Different VLMs are evaluated on 18 manipulation tasks under a fixed interaction budget. The analysis of experimental results motivates the Physical Barrel Hypothesis: different capabilities may constrain different parts of improvement. The five-axis metrics also distinguish systems with close public benchmark averages and show that high scores need not come with early or efficient gains. We study observational scaling from two perspectives: predicting the relative performance of VLM agents from their public capabilities, and forecasting later progress from early physical feedback. Together, these analyses ask how quickly and how far an agent can improve. Moreover, we conduct workspace interventions and then analyze what improvement leaves behind. Removing history reduces late-round success, frozen workspaces remain useful on unseen layouts, and three cross-task cases achieve success earlier. The results suggest that scene-specific adaptation and reusable experience can coexist.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CV"
-              ],
-              "published": "2026-10-19T17:59:30Z",
-              "url": "https://arxiv.org/abs/2610.26848",
-              "pdf_url": "https://arxiv.org/pdf/2610.26848v1",
-              "comment": "Tech Report",
-              "figure_url": "https://arxiv.org/html/2610.26848v1/assets/teaserv4.jpg",
-              "figure_caption": "Figure 1 : PhysRSI-eval at a glance. (Q1) Capability sources and the Physical Barrel Hypothesis. (Q2) Five-axis quantification and observational scaling of performance, gain timing and model rankings. T 50 T_{50} is the half-gain round, the first round at which the best mean score reaches half of it",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -9565,7 +9466,7 @@
                 "Yiliang Liu",
                 "Hao Dong"
               ],
-              "abstract": "Background and Objective: Our main goal is ultrasound guidance: moving a probe until its image matches a target view. Published methods for each part of a guide are evaluated in separate simulators. We asked whether these methods, combined into one guide, are good enough. Methods: We built USB Gym, a testbed whose standard engine simulates ultrasound from public patient CT, with a network drawing organ textures from CT labels. Its guide has three replaceable parts (slots), an organ segmenter, a controller and a reward, which received 20 published methods, each run on the same 60 episodes of six held-out patients. In each slot, a published method replaced ours only if detectably better on these patients. The better of this combination and our original guide on 20 new CTs is the benchmark baseline. A pose oracle, reading the exact probe pose available only in simulation, set the reference. The results below are exploratory. Results: On these CTs, the probe started on average 16.0 mm from the target view; the pose oracle brought it to 1.5 mm. Of the results known when the combination was fixed, only an image-similarity reward (SSIM) was slightly but detectably better, so the combination was our guide with that reward. This combination was the benchmark baseline, ending at 13.7 mm (16% of the oracle's progress). Conclusions: Combining untuned published methods with ours did not guide the probe near the target view; the task remains under-explored. The testbed accepts new methods; no guide was tested on hardware.",
+              "abstract": "Our main goal is ultrasound guidance: moving a probe until its image matches a target view. Published methods for each part of a guide are evaluated in separate simulators, so we asked whether these methods, combined into one guide, are good enough. We built USB Gym, a testbed with six replaceable parts in two groups. Its standard engine (anatomy, renderer and a network drawing organ textures from tissue labels) simulates ultrasound from public patient computed tomography and was held fixed. Its guide (organ segmenter, controller and reward) received 20 published methods, each run on the same 60 episodes of six held-out patients. In each guide part, a published method was used instead of ours only if detectably better on these patients. The better of this combination and our original guide on 20 new scans is the benchmark baseline. A pose oracle, reading the exact probe pose available only in simulation, set the reference. The results are exploratory. On these scans, the benchmark baseline ended 13.7 mm from the target view, from an average start of 16.0 mm, 16% of the progress of the pose oracle, at 1.5 mm. It is our guide with an image-similarity reward, structural similarity, the only published method that was slightly but detectably better among the results known when the combination was fixed. Combining untuned published methods with ours did not guide the probe near the target view, and the task remains under-explored. The testbed accepts new methods; no guide was tested on hardware.",
               "categories": [
                 "cs.CV",
                 "cs.LG",
@@ -9573,8 +9474,8 @@
               ],
               "published": "2026-11-05T17:34:53Z",
               "url": "https://arxiv.org/abs/2611.08352",
-              "pdf_url": "https://arxiv.org/pdf/2611.08352v1",
-              "comment": "75 pages; supplementary material (62 pages) as an ancillary file. Submitted to Computer Methods and Programs in Biomedicine. Code: https://github.com/tohnperfect/USBGym",
+              "pdf_url": "https://arxiv.org/pdf/2611.08352v2",
+              "comment": "20 pages; supplementary material (106 pages) as an ancillary file. Submitted to IEEE Access. Code: https://github.com/tohnperfect/USBGym",
               "figure_url": "https://arxiv.org/html/2611.08352v1/scene.png",
               "figure_caption": "Figure 2 : The patient’s CT skin, its screened windows and the contact plane, shown for training patient s0011. (a) The skin surface extracted from the patient’s labeled CT, with the liver and kidneys inside. Dots mark the faces of the screened acoustic windows on the skin: 50 for the liver and 63 f",
               "figure_source": "html",
@@ -9708,6 +9609,41 @@
         {
           "name": "Cewu Lu",
           "papers": [
+            {
+              "id": "2612.05882",
+              "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
+              "authors": [
+                "Mingyu Zhang",
+                "Yan Li",
+                "Yanjie Chen",
+                "Siyuan Chen",
+                "Tianxi Tan",
+                "Yuxiang Wu",
+                "Mohan Chen",
+                "Tianhao Cai",
+                "Bowen Ma",
+                "Youbin He",
+                "Kexuan Zhou",
+                "Jiaxin Li",
+                "Cewu Lu",
+                "Yong-Lu Li"
+              ],
+              "abstract": "As frontier models become increasingly capable agents, how far can they adapt through interaction when task demands or world dynamics change? Existing benchmarks reveal both progress and limitations, but scores on familiar tasks alone do not distinguish strategy reuse from adaptation through interaction. To probe this distinction, we introduce CounterPlay, an interaction benchmark of 615 tasks across 108 video games. Its diagnostic subset pairs changes to mechanics, goals, and constraints within visually and operationally complex games. Here, matched comparisons connect performance changes to task conditions, available feedback, and response time, providing a basis for diagnosing failures. Among six frontier models, GPT-6 Astra leads overall, yet even the strongest models remain far below human performance in counterfactual adaptation, rapid reaction, and long-term memory. Yet these gaps conceal retained abilities: with prior context available, leading models follow early requirements despite intervening tasks. Moreover, slowdown, feedback-retaining retries, and exploration-refined code recover some initial failures. Together, these findings make capability boundaries testable under changing conditions, connecting failure diagnosis to concrete targets for improving interactive intelligence.",
+              "categories": [
+                "cs.AI",
+                "cs.CV",
+                "cs.LG"
+              ],
+              "published": "2026-12-03T15:11:23Z",
+              "url": "https://arxiv.org/abs/2612.05882",
+              "pdf_url": "https://arxiv.org/pdf/2612.05882v1",
+              "comment": "",
+              "figure_url": "thumbs/2612.05882.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.02556",
               "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
@@ -10161,6 +10097,33 @@
           "name": "Fei Xia",
           "papers": [
             {
+              "id": "2612.06248",
+              "title": "Dr. SAM3: Towards Generalizable Text-Prompted 3D Medical Segmentation",
+              "authors": [
+                "Sangwoo Youn",
+                "Xiaoke Huang",
+                "Joonhyuk Seo",
+                "Fei Xia",
+                "Alvaro A. Cardenas",
+                "Yuyin Zhou"
+              ],
+              "abstract": "Text-prompted medical segmentation offers a simple interface: name a target and obtain its mask. However, even strong benchmark accuracy does not guarantee transfer: existing models, including medical adaptations of SAM3, degrade on external datasets or when computed tomography (CT) scans are preprocessed differently. We introduce Dr. SAM3, which adapts SAM3 to medical volumes by changing only its training and inference, not its architecture: training is rebalanced toward under-represented modalities and rare targets, and the model segments each slice independently or adds mask propagation between slices. On MedSegFM, the public five-modality benchmark used for training, the slice-wise model leads the evaluated models using public medical training data, with 77.8 mean semantic Dice and 40.5 mean instance F1. Without further fine-tuning, it attains the highest Dice among all evaluated text-prompted models on external CT and magnetic resonance datasets, and it segments organs in positron emission tomography, where training provides labels only for lesions, far more accurately than every baseline. Its accuracy changes by only 2.1 Dice points across three CT intensity conversions, whereas baselines adapted on the same data lose up to 37.0.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-03T18:42:09Z",
+              "url": "https://arxiv.org/abs/2612.06248",
+              "pdf_url": "https://arxiv.org/pdf/2612.06248v1",
+              "comment": "24 pages, 13 figures. Project page: https://ucsc-vlaa.github.io/Dr.SAM3",
+              "figure_url": "https://arxiv.org/html/2612.06248v1/method_v3.png",
+              "figure_caption": "Figure 2 : Overview of Dr. SAM3. (a) Pipeline; flames mark the modules fine-tuned from SAM3. Dr. SAM3-D uses the detector alone; Dr. SAM3-T adds masks propagated by the tracker. (b) Tracker adaptation on adjacent slices, from the center slice toward both ends.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://ucsc-vlaa.github.io/Dr.SAM3"
+              }
+            },
+            {
               "id": "2611.24805",
               "title": "Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices",
               "authors": [
@@ -10423,34 +10386,6 @@
               "comment": "",
               "figure_url": "https://arxiv.org/html/2610.40977v1/figures/duffing_rollout_phase_portrait.png",
               "figure_caption": "(a) Duffing oscillator",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.27387",
-              "title": "Training Controllable World Models via Action Influence Maximization",
-              "authors": [
-                "Samuel M. Bateman",
-                "Tenny Yin",
-                "Chongyi Zheng",
-                "Lei Huang",
-                "Brian Wang",
-                "Benjamin Eysenbach",
-                "Jaime Fernández Fisac",
-                "Dhruv Shah"
-              ],
-              "abstract": "Action-conditioned video generative models trained on successful, goal-directed demonstrations tend to ignore the commanded action, rendering a plausible expert-like future regardless of what is asked of them. We trace this failure to training data that lack sufficient action influence. We analyze this metric and prove that it upper bounds the action influence that any model trained on that data can express. Expert demonstrations, whose narrow action distributions let next states be predicted without attending to the action, set a low ceiling that no amount of model capacity alone can raise. Raising it requires collecting different data. We introduce Action Influence Maximization (AIM), an algorithm for actively collecting training data for improving dataset action influence. We compare the performance and data-efficiency of AIM against exploration heuristics and intrinsic-motivation methods on simulated navigation and manipulation tasks. In pixel-based manipulation, AIM is the only method that consistently improves controllability: 500 actively collected episodes added to 3k demonstrations match a world model trained on 300k expert episodes on end-effector controllability, an $85\\times$ reduction in data.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-10-19T23:21:18Z",
-              "url": "https://arxiv.org/abs/2610.27387",
-              "pdf_url": "https://arxiv.org/pdf/2610.27387v1",
-              "comment": "31 pages, 13 figures, CoRL 2026",
-              "figure_url": "https://arxiv.org/html/2610.27387v1/20261013-corl-motivation.png",
-              "figure_caption": "Figure 1 : Action-Conditioned Video Generative Models trained on near-expert data suffer from expert success bias and low controllability. The center panel shows a world model trained on expert data ignoring input actions and hallucinating a state closer to success. The right panel shows a world mod",
               "figure_source": "html",
               "video_url": null,
               "links": {}
