@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T20:09:05+00:00",
-  "day": "2026-12-07",
+  "updated": "2026-12-08T19:04:17+00:00",
+  "day": "2026-12-08",
   "days_back": 45,
-  "total": 238,
+  "total": 247,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -191,6 +191,35 @@
         {
           "name": "Pieter Abbeel",
           "papers": [
+            {
+              "id": "2612.10550",
+              "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+              "authors": [
+                "Alvin Zhu",
+                "Mengda Xu",
+                "Yifan Hou",
+                "Shenli Yuan",
+                "Ken Goldberg",
+                "Pieter Abbeel",
+                "Linxi \"Jim\" Fan",
+                "Yuke Zhu"
+              ],
+              "abstract": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-07T07:52:36Z",
+              "url": "https://arxiv.org/abs/2612.10550",
+              "pdf_url": "https://arxiv.org/pdf/2612.10550v1",
+              "comment": "Project page: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "figure_url": "https://arxiv.org/html/2612.10550v1/teaser.png",
+              "figure_caption": "Figure 2: Overview of Dex-DAgger. (a) During an intervention, the 16-DoF active glove worn by the human (leader) commands the robot hand. (b) The commanded hand, q cmd = q glove q_{\\mathrm{cmd}}=q_{\\mathrm{glove}} , with the policy target q π q_{\\pi} . (c) The robot hand (follower), stopped by an ob",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/gear/dex-dagger/"
+              }
+            },
             {
               "id": "2612.07934",
               "title": "Cléo: From Robot-Use To Robot-Dev Agents",
@@ -619,6 +648,68 @@
           "name": "Ken Goldberg",
           "papers": [
             {
+              "id": "2612.11634",
+              "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+              "authors": [
+                "Uksang Yoo",
+                "Shamak Gowda",
+                "Nikhil Jain",
+                "Daehwa Kim",
+                "Shutong Jin",
+                "Ziyang Chen",
+                "Holly Dinkel",
+                "Yuki Shirai",
+                "Devesh Jha",
+                "Kris Hauser",
+                "Ken Goldberg"
+              ],
+              "abstract": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280x faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/",
+              "categories": [
+                "cs.RO",
+                "cs.AI"
+              ],
+              "published": "2026-12-07T18:29:10Z",
+              "url": "https://arxiv.org/abs/2612.11634",
+              "pdf_url": "https://arxiv.org/pdf/2612.11634v1",
+              "comment": "9 pages, 6 figures, 3 tables. Project website: https://routing-hose.github.io/",
+              "figure_url": "https://arxiv.org/html/2612.11634v1/simulation_labeled.png",
+              "figure_caption": "Fig. 2: Different native hose geometries used for training. The left panels contrast the backend-specific hose discretizations; the right panel shows the common action/state representation exported for learning. Training data span four backends: Newton AVBD [ 1 ] , PhysX [ 3 ] , XPBD [ 4 ] , and Gen",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://routing-hose.github.io/"
+              }
+            },
+            {
+              "id": "2612.10550",
+              "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+              "authors": [
+                "Alvin Zhu",
+                "Mengda Xu",
+                "Yifan Hou",
+                "Shenli Yuan",
+                "Ken Goldberg",
+                "Pieter Abbeel",
+                "Linxi \"Jim\" Fan",
+                "Yuke Zhu"
+              ],
+              "abstract": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-07T07:52:36Z",
+              "url": "https://arxiv.org/abs/2612.10550",
+              "pdf_url": "https://arxiv.org/pdf/2612.10550v1",
+              "comment": "Project page: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "figure_url": "https://arxiv.org/html/2612.10550v1/teaser.png",
+              "figure_caption": "Figure 2: Overview of Dex-DAgger. (a) During an intervention, the 16-DoF active glove worn by the human (leader) commands the robot hand. (b) The commanded hand, q cmd = q glove q_{\\mathrm{cmd}}=q_{\\mathrm{glove}} , with the policy target q π q_{\\pi} . (c) The robot hand (follower), stopped by an ob",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/gear/dex-dagger/"
+              }
+            },
+            {
               "id": "2612.06252",
               "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
               "authors": [
@@ -631,13 +722,13 @@
                 "Spencer Huang",
                 "Ken Goldberg"
               ],
-              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code, the data and the training recipe to maximize policy success. The agents autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks reaches 98.0% with Agentic Data Curation, compared with 39.7% with the benchmarks' published data and training recipes on the nine tasks that provide them, and some policies trained in simulation can transfer to real robots zero-shot. All code, data and policy checkpoints are open-sourced at https://xinyuezhu.com/agentic-data-curation/",
               "categories": [
                 "cs.RO"
               ],
               "published": "2026-12-03T18:43:37Z",
               "url": "https://arxiv.org/abs/2612.06252",
-              "pdf_url": "https://arxiv.org/pdf/2612.06252v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.06252v2",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2612.06252v1/fig_learnability_v6.png",
               "figure_caption": "Figure 2: The Teacher–Student Performance Gap. For each of four tasks, four different coding agents each wrote privileged code (blue), and all four programs succeed on at least 97% of scenes, yet the success rates of policies trained on 1,000 demonstrations from each (orange) differ widely. Success ",
@@ -1666,7 +1757,7 @@
           ]
         }
       ],
-      "total": 45
+      "total": 48
     },
     {
       "name": "Stanford",
@@ -1676,6 +1767,30 @@
         {
           "name": "Chelsea Finn",
           "papers": [
+            {
+              "id": "2612.09497",
+              "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
+              "authors": [
+                "Perry Dong",
+                "Kevin On",
+                "Junik Bae",
+                "Dorsa Sadigh",
+                "Chelsea Finn"
+              ],
+              "abstract": "For reinforcement learning (RL) with expressive policies, such as diffusion and flow-matching policies, to be practical, it must be both performant, reaching high success with few environment samples, and easy to use, working out of the box without per-task tuning. EXPO made progress toward both by training the expressive policy only with a stable supervised objective, while a lightweight edit policy and Q-based selection improve on its samples. We view EXPO as alternating between an improvement step, which searches for better actions, and an amortization step, which distills them into the expressive policy. Because amortization can only be as good as the actions it imitates, performance is determined by the improvement step. That step, however, relies on the critic's value estimates, which are prone to errors such as overestimation bias, and a stronger improvement step is more likely to exploit the errors in critic learning. We propose EXPO2, which trains several edit policies, each with its own critic ensemble. Each set nominates its best action, and the nominees are scored by the critics of all sets. Because each executed action must also be valued highly by critics that did not propose it, selection is less able to exploit any single critic's errors, enabling a stronger improvement step. Across 10 challenging sparse-reward tasks, EXPO2 is 1.9x more sample efficient than EXPO and 2.9x more sample efficient than the next strongest prior method.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-06T08:10:44Z",
+              "url": "https://arxiv.org/abs/2612.09497",
+              "pdf_url": "https://arxiv.org/pdf/2612.09497v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.09497v1/figure1.png",
+              "figure_caption": "Figure 1: EXPO2 strengthens the improvement step without amplifying critic exploitation. Left: EXPO trains one edit policy against all critics, so it exploits their shared errors. EXPO2 trains each edit policy with its own critic ensemble, and a nominee must also be valued highly by the other sets’ ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.03534",
               "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
@@ -1812,6 +1927,33 @@
         {
           "name": "Shuran Song",
           "papers": [
+            {
+              "id": "2612.09232",
+              "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+              "authors": [
+                "Juhyun Jung",
+                "Hao Li",
+                "Max Du",
+                "Jaden Clark",
+                "Keunjae Kwak",
+                "Joshua Citron",
+                "Shuran Song",
+                "Mark Cutkosky"
+              ],
+              "abstract": "Precise manipulation with a free-floating underwater vehicle needs a policy that decides where the end-effector should go and a controller that moves the vehicle there against currents and drag; prior work provides one or the other. We combine a UMI-style policy trained only on land demonstrations with an RL controller trained only in simulation, which tracks the policy's end-effector trajectories on a real ROV; neither uses in-water data. The simulator's drag model is a neural surrogate fitted to CFD simulations of our vehicle. We hypothesize that hydrodynamics can be confined to the low-level controller, so that a policy trained only on land transfers, and that tight tolerances under changing conditions need a drag model fitted to the vehicle. In preliminary peg-in-hole trials at 3 mm clearance with the same policy, the RL controller completes nearly every insertion in still water and remains the most successful under flow and with a changed peg mass. MPC comes close only in still water, and PID fails, as do RL controllers trained with generic drag models.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-05T23:02:53Z",
+              "url": "https://arxiv.org/abs/2612.09232",
+              "pdf_url": "https://arxiv.org/pdf/2612.09232v1",
+              "comment": "7 pages, 4 figures, 1 table",
+              "figure_url": "thumbs/2612.09232.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.04362",
               "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -2514,6 +2656,30 @@
           "name": "Dorsa Sadigh",
           "papers": [
             {
+              "id": "2612.09497",
+              "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
+              "authors": [
+                "Perry Dong",
+                "Kevin On",
+                "Junik Bae",
+                "Dorsa Sadigh",
+                "Chelsea Finn"
+              ],
+              "abstract": "For reinforcement learning (RL) with expressive policies, such as diffusion and flow-matching policies, to be practical, it must be both performant, reaching high success with few environment samples, and easy to use, working out of the box without per-task tuning. EXPO made progress toward both by training the expressive policy only with a stable supervised objective, while a lightweight edit policy and Q-based selection improve on its samples. We view EXPO as alternating between an improvement step, which searches for better actions, and an amortization step, which distills them into the expressive policy. Because amortization can only be as good as the actions it imitates, performance is determined by the improvement step. That step, however, relies on the critic's value estimates, which are prone to errors such as overestimation bias, and a stronger improvement step is more likely to exploit the errors in critic learning. We propose EXPO2, which trains several edit policies, each with its own critic ensemble. Each set nominates its best action, and the nominees are scored by the critics of all sets. Because each executed action must also be valued highly by critics that did not propose it, selection is less able to exploit any single critic's errors, enabling a stronger improvement step. Across 10 challenging sparse-reward tasks, EXPO2 is 1.9x more sample efficient than EXPO and 2.9x more sample efficient than the next strongest prior method.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-06T08:10:44Z",
+              "url": "https://arxiv.org/abs/2612.09497",
+              "pdf_url": "https://arxiv.org/pdf/2612.09497v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.09497v1/figure1.png",
+              "figure_caption": "Figure 1: EXPO2 strengthens the improvement step without amplifying critic exploitation. Left: EXPO trains one edit policy against all critics, so it exploits their shared errors. EXPO2 trains each edit policy with its own critic ensemble, and a nominee must also be valued highly by the other sets’ ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2611.38518",
               "title": "Vision Pretraining for Efficient Online Reinforcement Learning",
               "authors": [
@@ -3177,7 +3343,7 @@
           ]
         }
       ],
-      "total": 43
+      "total": 46
     },
     {
       "name": "Carnegie Mellon University",
@@ -3187,6 +3353,38 @@
         {
           "name": "Deepak Pathak",
           "papers": [
+            {
+              "id": "2612.11710",
+              "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+              "authors": [
+                "Shantanu Jaiswal",
+                "Mihir Prabhudesai",
+                "Nikash Bhardwaj",
+                "Zheyang Qin",
+                "Amir Zadeh",
+                "Chuan Li",
+                "Katerina Fragkiadaki",
+                "Deepak Pathak"
+              ],
+              "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.LG",
+                "cs.RO"
+              ],
+              "published": "2026-12-07T18:59:22Z",
+              "url": "https://arxiv.org/abs/2612.11710",
+              "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+              "comment": "NeurIPS 2026 (Evaluations and Datasets Track). Project page: https://tts-eval-visgen.github.io",
+              "figure_url": "https://arxiv.org/html/2612.11710v1/qual_hybrid.png",
+              "figure_caption": "Figure 4 : Hybrid success cases. Green and red frames mark outputs that do and do not satisfy the prompt. Parallel sampling, step-by-step construction, and refinement each fail (left), while hybrid P-SS-IR (Sec. 4.4 ) succeeds: it runs two streams (rows) and outputs the highest-scoring state after t",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://tts-eval-visgen.github.io"
+              }
+            },
             {
               "id": "2611.29913",
               "title": "MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators",
@@ -3356,6 +3554,38 @@
         {
           "name": "Katerina Fragkiadaki",
           "papers": [
+            {
+              "id": "2612.11710",
+              "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+              "authors": [
+                "Shantanu Jaiswal",
+                "Mihir Prabhudesai",
+                "Nikash Bhardwaj",
+                "Zheyang Qin",
+                "Amir Zadeh",
+                "Chuan Li",
+                "Katerina Fragkiadaki",
+                "Deepak Pathak"
+              ],
+              "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+              "categories": [
+                "cs.CV",
+                "cs.AI",
+                "cs.LG",
+                "cs.RO"
+              ],
+              "published": "2026-12-07T18:59:22Z",
+              "url": "https://arxiv.org/abs/2612.11710",
+              "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+              "comment": "NeurIPS 2026 (Evaluations and Datasets Track). Project page: https://tts-eval-visgen.github.io",
+              "figure_url": "https://arxiv.org/html/2612.11710v1/qual_hybrid.png",
+              "figure_caption": "Figure 4 : Hybrid success cases. Green and red frames mark outputs that do and do not satisfy the prompt. Parallel sampling, step-by-step construction, and refinement each fail (left), while hybrid P-SS-IR (Sec. 4.4 ) succeeds: it runs two streams (rows) and outputs the highest-scoring state after t",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://tts-eval-visgen.github.io"
+              }
+            },
             {
               "id": "2611.36436",
               "title": "Learning to Persist in Visual Search",
@@ -3843,7 +4073,7 @@
           ]
         }
       ],
-      "total": 22
+      "total": 24
     },
     {
       "name": "MIT",
@@ -4856,7 +5086,8 @@
                 "Ran Tao",
                 "Bryan Dai",
                 "Jiafeng Liang",
-                "Jinyang Jiang"
+                "Jinyang Jiang",
+                "Yijie Peng"
               ],
               "abstract": "Long-horizon LLM agents interact with their environments through complete assistant turns while generating each action token by token. We observe that critic values vary primarily across turns, motivating optimization anchored at turns with finer credit allocation among tokens. We propose Multiscale Policy Optimization (MPO), combining Multiscale Advantage Estimation (MAE) and turn-level importance sampling to align credit assignment and policy updates at the turn scale. Extensive experiments across search, tool-use, and automation tasks with 4B and 30B-A3B models demonstrate consistent gains over strong RL baselines.",
               "categories": [
@@ -4864,7 +5095,7 @@
               ],
               "published": "2026-10-26T08:22:11Z",
               "url": "https://arxiv.org/abs/2610.35013",
-              "pdf_url": "https://arxiv.org/pdf/2610.35013v2",
+              "pdf_url": "https://arxiv.org/pdf/2610.35013v3",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2610.35013v2/critic_value_population.png",
               "figure_caption": "Figure 7: Critic-value structure across turns. (a) Within-turn (horizontal) versus between-turn (vertical) RMS deviations, weighted by token count. Each point is a trajectory; the dashed line marks equality. (b) Median between-turn variance share versus training step, with token weighting (blue) and",
@@ -5436,6 +5667,59 @@
           "name": "Yuke Zhu",
           "papers": [
             {
+              "id": "2612.10550",
+              "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+              "authors": [
+                "Alvin Zhu",
+                "Mengda Xu",
+                "Yifan Hou",
+                "Shenli Yuan",
+                "Ken Goldberg",
+                "Pieter Abbeel",
+                "Linxi \"Jim\" Fan",
+                "Yuke Zhu"
+              ],
+              "abstract": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-07T07:52:36Z",
+              "url": "https://arxiv.org/abs/2612.10550",
+              "pdf_url": "https://arxiv.org/pdf/2612.10550v1",
+              "comment": "Project page: https://research.nvidia.com/labs/gear/dex-dagger/",
+              "figure_url": "https://arxiv.org/html/2612.10550v1/teaser.png",
+              "figure_caption": "Figure 2: Overview of Dex-DAgger. (a) During an intervention, the 16-DoF active glove worn by the human (leader) commands the robot hand. (b) The commanded hand, q cmd = q glove q_{\\mathrm{cmd}}=q_{\\mathrm{glove}} , with the policy target q π q_{\\pi} . (c) The robot hand (follower), stopped by an ob",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://research.nvidia.com/labs/gear/dex-dagger/"
+              }
+            },
+            {
+              "id": "2612.08573",
+              "title": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+              "authors": [
+                "Deming Li",
+                "Shuang Wu",
+                "Yuke Zhu",
+                "Yilun Du",
+                "Hongyuan Yuan"
+              ],
+              "abstract": "While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framework that leverages simple, idealized rigid-body simulations, analogous to physicists' thought experiments, to improve physical understanding in video world models. PhySpark jointly predicts video and 3D motion through a shared diffusion transformer, allowing physical constraints on 3D outputs to improve the physical accuracy of generated videos. Video generation at inference requires neither explicit physical parameters nor a dedicated 3D branch; when physical parameters are available, parameter-conditioned PhySpark uses them to guide generation. Our training pipeline uses 11.29 hours of simulated physical events captured from different viewpoints. Evaluations on held-out simulated episodes demonstrate improved physical understanding across diverse scenarios, reflected in more accurate motion predictions. Across three video backbones, PhySpark achieves relative gains of up to 10.8% over video-only fine-tuning on Physics-IQ Solid Mechanics. PhySpark-tuned Cosmos 3 Nano (16B) matches Cosmos 3 Super (64B) on this benchmark, with parameter conditioning and scale selection further increasing its relative gain to 27.1%. On seven RoboTwin 2.0 tasks, a PhySpark-tuned policy improves mean success from 81.6% to 89.9% over the pretrained-model policy.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-05T04:55:15Z",
+              "url": "https://arxiv.org/abs/2612.08573",
+              "pdf_url": "https://arxiv.org/pdf/2612.08573v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.08573v1/figures/fig2_architecture.png",
+              "figure_caption": "Figure 2 : PhySpark overview. (a) Co-training. A simulated video and its 3D state, represented as a geometry video in physical units, are encoded by frozen VAEs and denoised jointly by one shared DiT. Self-attention is directional (Section 3.2 ): 3D queries attend to video tokens, while video querie",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.06252",
               "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
               "authors": [
@@ -5448,13 +5732,13 @@
                 "Spencer Huang",
                 "Ken Goldberg"
               ],
-              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+              "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code, the data and the training recipe to maximize policy success. The agents autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks reaches 98.0% with Agentic Data Curation, compared with 39.7% with the benchmarks' published data and training recipes on the nine tasks that provide them, and some policies trained in simulation can transfer to real robots zero-shot. All code, data and policy checkpoints are open-sourced at https://xinyuezhu.com/agentic-data-curation/",
               "categories": [
                 "cs.RO"
               ],
               "published": "2026-12-03T18:43:37Z",
               "url": "https://arxiv.org/abs/2612.06252",
-              "pdf_url": "https://arxiv.org/pdf/2612.06252v1",
+              "pdf_url": "https://arxiv.org/pdf/2612.06252v2",
               "comment": "",
               "figure_url": "https://arxiv.org/html/2612.06252v1/fig_learnability_v6.png",
               "figure_caption": "Figure 2: The Teacher–Student Performance Gap. For each of four tasks, four different coding agents each wrote privileged code (blue), and all four programs succeed on at least 97% of scenes, yet the success rates of policies trained on 1,000 demonstrations from each (orange) differ widely. Success ",
@@ -5745,6 +6029,30 @@
           "name": "Peter Stone",
           "papers": [
             {
+              "id": "2612.09957",
+              "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+              "authors": [
+                "Max Rudolph",
+                "Rohan Patel",
+                "Alexander Levine",
+                "Peter Stone",
+                "Amy Zhang"
+              ],
+              "abstract": "Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings. Prior work uses these data to learn visual representations for downstream control with limited action-labeled data. However, time-correlated visual distractions can degrade the representations learned by these methods. Critically, in many common visual control tasks, a naive encoder cannot distinguish noise from controllable features, leading to poor generalization. In this work, we consider action-free trajectories grouped by known data-collection policy within a shared environment. We introduce CARDPol, a representation-learning objective that predicts policy identity from pairs of observations. Under appropriate assumptions, we show that the ground-truth endogenous representation minimizes our objective. Empirically, our proposed loss learns representations that exhibit reduced sensitivity to time-correlated exogenous noise. CARDPol improves distracted LIBERO success by 18.8% percent on average and DMC video-distraction returns by 39.9% over the strongest evaluated baseline in each setting. On human egocentric video from EgoDex, it achieves the lowest mean wrist-position decoding error, with the closest baseline exhibiting 15% worse error. Our results demonstrate that policy identity can provide useful supervision for learning control-relevant representations from high-dimensional observations without action labels.",
+              "categories": [
+                "cs.LG"
+              ],
+              "published": "2026-12-06T19:08:43Z",
+              "url": "https://arxiv.org/abs/2612.09957",
+              "pdf_url": "https://arxiv.org/pdf/2612.09957v1",
+              "comment": "27 pages",
+              "figure_url": "https://arxiv.org/html/2612.09957v1/left_robot.png",
+              "figure_caption": "(a) Depiction of two observations of a robot following Policy A",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
               "id": "2612.07822",
               "title": "A Successor-Measure-Based Framework for Unsupervised RL",
               "authors": [
@@ -5882,7 +6190,7 @@
           ]
         }
       ],
-      "total": 19
+      "total": 22
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6333,6 +6641,32 @@
           "name": "Jan Peters",
           "papers": [
             {
+              "id": "2612.11084",
+              "title": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+              "authors": [
+                "Aditya Bhatt",
+                "Ansh Prakash",
+                "João Carvalho",
+                "Puze Liu",
+                "Jan Peters"
+              ],
+              "abstract": "Skateboarding combines dynamic whole-body control with manipulation of an underactuated object. We present, to our knowledge, the first humanoid system to execute skateboard tricks, with a diverse skill library comprising mounting, pushing, dismounting, manuals, ollies, shove-its, kickflips, and walk-the-dog. Crucially, these skills are blind: they rely on the robot's onboard proprioception alone, without any access to board pose, vision, tracking markers, tactile sensors, or force/torque feedback. To make narrow reference-imitation policies usable from diverse initial states, we introduce a funneling curriculum that teaches each policy to seek trick-specific footholds through contact before execution. Simulation experiments quantify foothold acquisition and skill execution for four skills, while we deploy the complete eight-skill repertoire on the real robot. State-estimation analysis and controlled interventions provide evidence that contact-driven interactive perception enables blind manipulation of the moving board.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-07T13:45:17Z",
+              "url": "https://arxiv.org/abs/2612.11084",
+              "pdf_url": "https://arxiv.org/pdf/2612.11084v1",
+              "comment": "Manuscript accepted at the CoRL 2026 workshop on Contact-Rich Loco-Manipulation. Project webpage: https://aditya.bhatts.org/TheBlindSkateboarder",
+              "figure_url": "https://arxiv.org/html/2612.11084v1/sankey-pop-shuvit.png",
+              "figure_caption": "Fig. 2 : Pop Shove-it execution study. In A , an episode begins with the robot standing at a random position on the board. In the first 1 1 s idle phase, policy moves the robot’s feet to the trick’s required foothold. In the next 1.7 1.7 s, it executes the trick by jumping off the board while simult",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://aditya.bhatts.org/TheBlindSkateboarder"
+              }
+            },
+            {
               "id": "2612.07790",
               "title": "Belief-Based Geometric Policy Composition for Shared Autonomy",
               "authors": [
@@ -6646,46 +6980,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.33807",
-              "title": "RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models",
-              "authors": [
-                "Doanh Le Thien",
-                "Viet-Thanh Nguyen",
-                "Pham Tri Quang",
-                "Nhi Pham",
-                "Christopher Wewer",
-                "Minh-Loi Nguyen",
-                "Hoang H. Tran",
-                "Tho Le",
-                "Tung M. Luu",
-                "Dung D. Le",
-                "Vu N. Duong",
-                "Jonas Fischer",
-                "Ngan Le",
-                "An Thai Le",
-                "Daniel Sonntag",
-                "Gim Hee Lee",
-                "James Zou",
-                "Mathias Niepert",
-                "Jan Peters",
-                "Duy M. H. Nguyen",
-                "Ngo Anh Vien"
-              ],
-              "abstract": "Video world models (VWMs) are rapidly emerging as scalable neural simulators for robotic manipulation. However, most benchmarks only evaluate them as open-world video generators, using Vision-Language Models (VLMs) that lack strict 3D spatial and kinematic reasoning. To bridge this gap, we introduce RoboWorM, a comprehensive, deployment-aware benchmark that leverages known hardware priors such as robot kinematic trees and fixed camera configurations, to systematically examine structural and spatiotemporal fidelity. RoboWorM curates 1,605 episodes across single-arm, bimanual, and humanoid morphologies, spanning both Markovian and long-horizon non-Markovian tasks under single- and multi-view setups. To explicitly measure physical consistency, we propose two deterministic, VLM-free metrics: KIVA for intra-view kinematic stability, and RIGIS for multi-view geometric consistency. By exploiting intrinsic robotic invariants, KIVA improves hallucination detection alignment with human annotations by 25.8% relative to the strongest frontier VLMs, while RIGIS achieves a 130% higher Spearman correlation with human preferences. Furthermore, since real-world deployment requires low inference latency, we utilize RoboWorM to conduct the first large-scale audit of the quality-efficiency trade-off. Evaluating 9 state-of-the-art acceleration techniques across 3 leading world models (over 29,000 generated rollouts), we demonstrate how these acceleration methods can retain superficial visual quality while silently compromising deployment-critical physical constraints. Using our metrics, we achieve 2.3$\\times$ maximum inference speed-up with minimal quality loss.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-24T17:11:06Z",
-              "url": "https://arxiv.org/abs/2610.33807",
-              "pdf_url": "https://arxiv.org/pdf/2610.33807v1",
-              "comment": "First version, 52 pages",
-              "figure_url": "https://arxiv.org/html/2610.33807v1/dataset_stats.png",
-              "figure_caption": "Figure 2: Benchmark Composition and Statistical Breakdown of RoboWorM . Data diversity spans a balanced mix of Markovian (short-horizon) and non-Markovian (long-horizon) task dynamics, task skills, and an even distribution across three robot morphologies. We benchmark 9 state-of-the-art acceleration",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -6947,6 +7241,57 @@
         {
           "name": "Yang Gao",
           "papers": [
+            {
+              "id": "2612.10313",
+              "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+              "authors": [
+                "Jinpeng Xue",
+                "Yanqi Bao",
+                "Jing Huo",
+                "Zhengqing Chen",
+                "Kai Chen",
+                "Jieqi Shi",
+                "Yang Gao"
+              ],
+              "abstract": "Training embodied navigation policies requires diverse sim ulation environments, making agentic 3D scene genera tion a scalable source of training data. Existing methods primarily prioritize visual realism and physical plausibil ity, often overlooking scene navigability and training util ity, resulting in scenes-data whose difficulty may be poorly matched to the current policy model and costly to regener ate. We propose PAGen, a policy-in-the-loop agentic 3D scene generation framework that leverages policy execu tion feedback to assess generated scenes-data and provide guidance to edit data following the navigation policy ca pabilities. Specifically, we introduce Task-Difficulty-Aware Scene Planning, which estimates the initial scene difficulty based on the policy model and translates the task descrip tion and estimated difficulty into a structured scene rep resentation to guide scene generation. Then, Execution Grounded Diagnosis is designed for comparing policy roll outs under standard and oracle-assisted settings, combin ing task outcomes, behavioral traces, and spatial evidence to identify informative scenes and derive editing requests. Based on these requests, Constrained Scene Editing im plements constraint-compliant local modifications to gener ated scenes, enabling efficient iterative refinement without full-scene regeneration. Experiments on HM3D V1, HM3D V2, and HSSD demonstrate that PAGen improves down stream navigation policy performance over existing 3D scene generation methods while increasing data efficiency and reducing generation costs.Project page: https:// doublebeta25.github.io/PAGen/.",
+              "categories": [
+                "cs.CV"
+              ],
+              "published": "2026-12-07T04:27:57Z",
+              "url": "https://arxiv.org/abs/2612.10313",
+              "pdf_url": "https://arxiv.org/pdf/2612.10313v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.10313v1/prior_methods.png",
+              "figure_caption": "Figure 1 : Comparison with prior scene-generation methods. (a) Downstream navigation success rate and data efficiency comparison, where data efficiency measured as the yield of navigation-usable training scenes. Prior methods may be unusable for navigation due to obstructed passages, inaccessible ta",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.09418",
+              "title": "Text2EMG: Text-Conditioned Multichannel sEMG Generation via Flow Matching",
+              "authors": [
+                "Chiyue Wang",
+                "Xiuheng Wang",
+                "Yang Gao",
+                "Zhanpeng Jin"
+              ],
+              "abstract": "Surface electromyography (sEMG) records muscle activity and supports motor intent recognition and human-computer interaction. Multimodal large language models align representations of images, speech, and other modalities with language. This paradigm is beginning to extend to sEMG signals. To learn how to interpret hand actions from sEMG, these models need many examples that pair waveforms with action descriptions. Widely used sEMG datasets mostly provide action labels and rarely describe how the hand moves. To construct such pairs, we propose Text2EMG, a framework for generating multichannel sEMG from text. Text2EMG tokenizes each action description and uses the semantically adapted token sequence to condition hierarchical flow matching. Hand pose measurements provide motor-consistency supervision during training. Configuration-aware Ring adaptation uses the generated source waveforms to synthesize signals at unobserved target electrodes. On EMG2POSE and NinaPro-DB2, Text2EMG achieves the lowest Physio-FID and motion MAE among the compared methods. In the text ablations, the full model responds most accurately to action switches and paraphrases. Pose guidance improves the accuracy of motion decoded from generated sEMG. Ring adaptation gives the lowest adjacent-channel correlation error in every tested layout.",
+              "categories": [
+                "cs.AI",
+                "cs.CL",
+                "cs.LG"
+              ],
+              "published": "2026-12-06T05:45:07Z",
+              "url": "https://arxiv.org/abs/2612.09418",
+              "pdf_url": "https://arxiv.org/pdf/2612.09418v1",
+              "comment": "12 pages, 10 figures, 7 tables",
+              "figure_url": "https://arxiv.org/html/2612.09418v1/graphical_abstract.png",
+              "figure_caption": "Fig. 1: Concept of Text2EMG. An action description conditions multichannel sEMG generation, and hand pose measurements provide motor-consistency supervision during training.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.05939",
               "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
@@ -8159,36 +8504,42 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.33661",
-              "title": "Tracking Is Not Sensing: Artifact-Aware Thermal Video Respiration Estimation in Head-Free Marmosets",
-              "authors": [
-                "Penghao Wang",
-                "Sen Yang",
-                "Fenghua Xie",
-                "He Wang",
-                "Xindong Song"
-              ],
-              "abstract": "Continuous physiological monitoring is essential for linking behavior, internal state, and neural activity in neuroscience and translational research. In common marmosets, a key nonhuman primate model for social neuroscience, respiratory rate provides a basic readout of arousal, stress, and physiological regulation. Contact sensors can provide accurate measurements, but they add preparation burden and may interfere with head-free behavioral protocols. Thermal video offers a noncontact alternative by capturing breathing-related temperature changes around the nose and mouth. However, in head-free marmosets, these cues are weak, localized, and easily corrupted by head motion, pose changes, and fur. Here we show that this setting exposes a broader challenge in video-based physiological sensing: visually reliable tracking does not necessarily imply physiologically valid measurement. Using synchronized thermal video and contact respiration recordings, we show that marmoset respiration is recoverable from thermal video but strongly ROI-sensitive. Under head-free motion, visually plausible nasal tracking can still produce traces inconsistent with contact respiration, demonstrating that tracking is not sensing. We therefore estimate respiratory rate from learned temporal signals extracted from thermal clips and introduce Selective Temporal Attenuation Regularization (STAR). STAR selectively attenuates high-motion thermal discontinuities through local temporal imputation during training, regularizing models toward respiration-consistent dynamics while leaving inference unchanged on raw video. Across multiple deep-learning backbones, STAR improves head-free estimation, reaching 2.23 bpm MAE compared with 20.76 bpm for tracked ROI analysis.",
-              "categories": [
-                "cs.CV"
-              ],
-              "published": "2026-10-24T13:18:58Z",
-              "url": "https://arxiv.org/abs/2610.33661",
-              "pdf_url": "https://arxiv.org/pdf/2610.33661v1",
-              "comment": "WACV 2027",
-              "figure_url": "https://arxiv.org/html/2610.33661v1/overview.png",
-              "figure_caption": "Figure 1 : Tracking is not sensing in head-free thermal respiration monitoring. Left to right: synchronized thermal video and contact respiration provide paired observations; respiration related thermal cues are local and ROI sensitive; under head-free motion, visually successful CSRT tracking can s",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "Hao Dong",
           "papers": [
+            {
+              "id": "2612.08689",
+              "title": "SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation",
+              "authors": [
+                "Muhe Cai",
+                "Yi Wei",
+                "Xiaoqi Li",
+                "Kefei Zhu",
+                "Yan Shen",
+                "Chenrui Zhang",
+                "Jiafeng Xu",
+                "Ran Cheng",
+                "Hao Dong"
+              ],
+              "abstract": "Dexterous manipulation with multi-finger robotic hands remains challenging due to the scarcity of large-scale dexterous data compared with the abundant parallel-gripper demonstrations. This data imbalance naturally motivates transferring knowledge from data-rich parallel-gripper policies to dexterous hands, yet we find that such cross-embodiment transfer is inherently asymmetric: arm motions are largely reusable across end-effectors, whereas dexterous hand control requires substantially greater embodiment-specific adaptation. Moreover, replacing the end-effector alters the policy observations through changes in robot morphology, self-occlusion, and hand-object interaction patterns, requiring adaptation to these embodiment-specific cues while preserving broadly useful knowledge acquired during pretraining. Based on this observation, we propose SG2Dex (Selective Gripper-to-Dexterous Transfer), a transfer-aware post-training framework for adapting pretrained parallel-gripper policies to dexterous manipulation. SG2Dex introduces Decoupled Action Modeling (DAM), which separates arm and hand action representations, allowing hand prediction to condition on transferable arm context while preventing newly adapted hand actions from influencing the arm. We further propose Selective Representation Distillation (SRD), which softly anchors selected multimodal representations to a frozen pretrained policy, balancing the preservation of reusable knowledge with the representation updates required for dexterous adaptation. Experiments on two real-world robot embodiments across seven manipulation tasks show that SG2Dex consistently outperforms all evaluated baselines, with particularly strong gains on tasks requiring multi-stage execution. The code, dataset, and additional information are available on our project page: https://sg2dex.caicai0052.workers.dev.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-05T08:34:33Z",
+              "url": "https://arxiv.org/abs/2612.08689",
+              "pdf_url": "https://arxiv.org/pdf/2612.08689v1",
+              "comment": "8 pages, 3 figures, 3 tables",
+              "figure_url": "https://arxiv.org/html/2612.08689v1/teaser_v3.1.png",
+              "figure_caption": "Fig. 1: Motivation and overview of SG2Dex. Direct fine-tuning of a gripper pretrained policy suffers from a substantial embodiment gap. SG2Dex exploits the asymmetry in action transferability through Decoupled Action Modeling (DAM) and balances pretrained knowledge and dexterous-specific representat",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://sg2dex.caicai0052.workers.dev"
+              }
+            },
             {
               "id": "2611.41803",
               "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
@@ -8645,41 +8996,37 @@
                 "project": "https://resmerge.github.io/",
                 "code": "https://github.com/ResMerge/resmerge-official"
               }
-            },
-            {
-              "id": "2610.33794",
-              "title": "One Scan is Enough: Demonstration-Free Adaptation for Language-Guided Navigation",
-              "authors": [
-                "Zhuoyuan Yu",
-                "Yuxing Long",
-                "Du Wang",
-                "Junyang Wang",
-                "Hongwei Fan",
-                "Hao Dong"
-              ],
-              "abstract": "Deploying a language-guided navigation policy in a new building usually means watching it fail. Public-benchmark VLAs degrade scene by scene as layout, appearance, and language drift, and the standard fix of teleoperating fresh trajectories on site does not scale. We replace human demonstration with a single brief iPhone scan. Scan2Instruction compiles that scan into a complete training environment, automatically synthesizing executable navigation episodes with grounded instructions. PRPT-KS then adapts the policy through a closed-form Pareto utility read directly off the reconstructed scene, with no learned critic and no human labels. Across five real environments, the two designs together drive our RealNav to an 85% real-robot success rate, compared with 49% for a RealNav baseline post-trained on human demonstrations, and still achieve 82% in unscanned regions of the same buildings, compared with 41% for the same baseline. Our work turns demonstration-free scene adaptation for language-guided navigation from an aspiration into a working reality.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.CL",
-                "cs.CV",
-                "cs.LG"
-              ],
-              "published": "2026-10-24T16:53:59Z",
-              "url": "https://arxiv.org/abs/2610.33794",
-              "pdf_url": "https://arxiv.org/pdf/2610.33794v1",
-              "comment": "NeurIPS 2026",
-              "figure_url": "https://arxiv.org/html/2610.33794v1/teasor.png",
-              "figure_caption": "Figure 1: One iPhone scan, a deployable language-guided navigation policy. Left: Scan2Instruction compiles a brief handheld scan into scene-specific training episodes, and PRPT-KS adapts RealNav on them with no demonstrations and no human labels. Right: real-robot rollouts following natural-language",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
         {
           "name": "Cewu Lu",
           "papers": [
+            {
+              "id": "2612.08837",
+              "title": "RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice",
+              "authors": [
+                "Wenjing Tang",
+                "Jintian Cai",
+                "Yuan Liu",
+                "Jingwen Shang",
+                "Cewu Lu",
+                "Panpan Cai"
+              ],
+              "abstract": "Household robots must be prepared to perform a wide range of tasks unknown before deployment. While vision-language model (VLM) agents can reason about unfamiliar tasks, repeated online inference is costly, and acquiring skills through physical practice can be time-consuming and unsafe. We introduce RoboEden, a framework that leverages passive observations of the target scene to structure self-directed practice and acquire maximally reusable skills before deployment. Given a video of the target scene, RoboEden reconstructs an interactive digital scene, imagines diverse long-horizon tasks, and organizes them into a multi-task graph to schedule practice that maximizes skill reusability, diversity, and learning efficiency. A multi-agent coding team synthesizes and refines skill policies through closed-loop trials, building skill and experience libraries. At deployment, an online planner leverages both libraries for new user requests, while the skill policies adaptively compute motion trajectories from current observations by combining geometric processing with motion planning tools. Across four simulated household scenes and their variants, offline-trained RoboEden achieves 98.6% overall success and 100% on long-horizon tasks requiring up to 24 actions, while substantially reducing online inference costs. Its online-only variant achieves 67.4% overall success, outperforming an existing online baseline by 22.9 percentage points. Preliminary real-world experiments further demonstrate zero-shot skill transfer.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-05T12:28:26Z",
+              "url": "https://arxiv.org/abs/2612.08837",
+              "pdf_url": "https://arxiv.org/pdf/2612.08837v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.08837v1/fig1_overview.png",
+              "figure_caption": "Fig. 1: Overview of RoboEden.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.05882",
               "title": "Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play",
@@ -9061,7 +9408,7 @@
           ]
         }
       ],
-      "total": 67
+      "total": 69
     },
     {
       "name": "工业界研究团队",
