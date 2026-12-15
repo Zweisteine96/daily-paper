@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T22:07:58+00:00",
-  "day": "2026-12-13",
+  "updated": "2026-12-15T02:33:45+00:00",
+  "day": "2026-12-15",
   "days_back": 45,
-  "total": 242,
+  "total": 239,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -192,6 +192,29 @@
         {
           "name": "Pieter Abbeel",
           "papers": [
+            {
+              "id": "2612.17731",
+              "title": "Disentanglement from Nonlinear Task Sparsity",
+              "authors": [
+                "Kwanyoung Park",
+                "Kevin Frans",
+                "Pieter Abbeel"
+              ],
+              "abstract": "In this work, we study representation learning through sparsity of the task: each task depends on only small subset of the factors in the representation. Prior work has theoretically shown that such representations can be recovered through sparsity-aware multi-task learning. However, practical realizations have been limited to linear task heads, limiting their scalability. Extending task sparsity to nonlinear predictors is challenging because sparsity is inherently discrete and therefore difficult to optimize with gradient-based methods. To address this challenge, we propose Disentanglement from Task Sparsity (DTS), a general sparsity-aware representation learning framework for recovering disentangled representations from nonlinear multi-task datasets. DTS formulates task sparsity as a task-conditioned binary masking problem, imposing sparsity only through the masking operation and allowing nonlinear task heads to learn from the masked features. Empirically, we evaluate DTS on a multi-task dataset generated following the CLEVR protocol~\\citep{johnson2017clevr}. We show that DTS recovers the underlying disentangled factors from nonlinear tasks and the learned representation enables strong OOD generalization through sparse downstream task learning. Finally, our analysis shows that both the masking architecture and the sparsity objective are crucial for learning disentangled representations from nonlinear tasks.",
+              "categories": [
+                "cs.LG",
+                "cs.AI"
+              ],
+              "published": "2026-12-10T22:07:43Z",
+              "url": "https://arxiv.org/abs/2612.17731",
+              "pdf_url": "https://arxiv.org/pdf/2612.17731v1",
+              "comment": "Submitted to ICLR 2027. 26 pages, 1 figure",
+              "figure_url": "https://arxiv.org/html/2612.17731v1/DTSteaser.png",
+              "figure_caption": "Figure 1: Architecture of DTS . DTS formulates the sparsity optimization problem as a task-conditioned binary masking problem. Sparsity is imposed by penalizing the masking probability, which can be optimized with gradient descent.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.10550",
               "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
@@ -1751,7 +1774,7 @@
           ]
         }
       ],
-      "total": 48
+      "total": 49
     },
     {
       "name": "Stanford",
@@ -1924,6 +1947,31 @@
         {
           "name": "Shuran Song",
           "papers": [
+            {
+              "id": "2612.17795",
+              "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
+              "authors": [
+                "Jack Goler",
+                "Austin Patel",
+                "Chuer Pan",
+                "Shuran Song"
+              ],
+              "abstract": "Policies trained on wrist-camera observations are coupled to the gripper that collected them and degrade when deployed on another gripper. Proposed remedies hide the end-effector out of the model's attention, erase it from the image, or replace it with the target gripper. Prior works proposing these remedies find narrow cases where they shine. What is missing is a comprehensive evaluation across manipulation domains, diverse embodiments, and gripper transfer methodologies. We thus conduct an empirical study to compare three representative gripper transfer approaches against the unmodified-data control under matched conditions on six manipulation experiments. These experiments span prehensile and non-prehensile contact modes, manipulation domains beyond pick-and-place, and conflicting embodiment-specific manipulation strategies. We also study differing embodiments: grippers with varying finger geometry in the UMI family, human hand to dexterous hand, and varied gripper cameras. Surprisingly, unmodified source data consistently matched or outperformed other strategies under both zero-shot and finetuning conditions. Gripper transfer methods that edit the source data end up destroying fine-grained contact details or introduce artifacts that outweigh the benefits of narrowing the visual gap. Datasets collected on the wrong end-effector improve performance and are a pretraining resource rather than a liability, but current visual adaptation methods cost more than they return.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-11T00:14:33Z",
+              "url": "https://arxiv.org/abs/2612.17795",
+              "pdf_url": "https://arxiv.org/pdf/2612.17795v1",
+              "comment": "13 pages, 10 figures. Project page: https://umi2umi.github.io",
+              "figure_url": "https://arxiv.org/html/2612.17795v1/figs/evaluation_figure.jpg",
+              "figure_caption": "Fig. 3: Comprehensive evaluation of gripper transfer. To rigorously study gripper transfer we consider multiple evaluation criteria. We ablate the amount of training data available on the target embodiment, source and target embodiments, contact modes, and manipulation strategies.",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://umi2umi.github.io"
+              }
+            },
             {
               "id": "2612.09232",
               "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
@@ -3005,38 +3053,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.00405",
-              "title": "Behavior Graphs: Unsupervised Graph Structures for Interpreting Robot Deployment Data",
-              "authors": [
-                "Erik Bauer",
-                "Jakob Thumm",
-                "Christopher Agia",
-                "Rohan Sinha",
-                "Chen Xu",
-                "Haruki Nishimura",
-                "Jeannette Bohg",
-                "Marco Pavone",
-                "Masha Itkina"
-              ],
-              "abstract": "Data flywheels promise continuous improvement via insights from deployment data. Understanding how the deployed model succeeds and fails can steer subsequent data collection towards patching failures and reinforcing successes. However, robot deployments create large volumes of high-dimensional rollout data, which is challenging to understand and confidently ground data collection decisions in. To make deployment data easier to analyze and act on, we propose behavior graphs, which compress policy rollouts into a single interpretable, directed graph. We construct the graphs by learning to identify similar behavior modes across rollouts, connecting the behaviors temporally, and finally linking them to outcomes. In a user study on three real-world tasks, where participants analyzed rollouts to choose a data collection strategy, 16 of 18 preferred behavior graphs to rollout videos, reaching comparable conclusions with 40.3% lower perceived temporal demand and 37.6% lower effort. Beyond interpretability for deployment data, behavior graphs are capable progress predictors: across 43 datasets, they improve the rank correlation between predicted progress and true temporal order by 22.9% and reduce mean absolute error by 53.5% relative to the strongest baseline. As the number of deployed robots grows, behavior graphs lend structure to high-dimensional policy rollouts and make deployment data easier to interpret and reason about.",
-              "categories": [
-                "cs.RO",
-                "cs.AI",
-                "cs.LG"
-              ],
-              "published": "2026-10-30T21:51:01Z",
-              "url": "https://arxiv.org/abs/2611.00405",
-              "pdf_url": "https://arxiv.org/pdf/2611.00405v2",
-              "comment": "8 pages, 6 figures, 3 tables. Project website: https://behavior-graphs.com/",
-              "figure_url": "https://arxiv.org/html/2611.00405v2/study_tasks.png",
-              "figure_caption": "Figure 3 : Tasks for the user study, in which participants analyze policy rollouts to choose which demonstrations to collect next. Keyframes of a successful rollout from left to right. (a) Set table : places a pumpkin, then a milk carton from the shelf; the training data omits the carton’s leftmost ",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://behavior-graphs.com/"
-              }
             }
           ]
         },
@@ -4232,34 +4248,6 @@
               "links": {
                 "project": "https://yewr.github.io/epo"
               }
-            },
-            {
-              "id": "2611.00499",
-              "title": "Knowing Where to Look: Interactive Object Search via Spatial-Semantic Fusion",
-              "authors": [
-                "Aditya Agarwal",
-                "Lucy Cai",
-                "Kelly Lu",
-                "Travis Manderson",
-                "Nicholas Roy",
-                "Tomás Lozano-Pérez",
-                "Leslie Pack Kaelbling"
-              ],
-              "abstract": "When searching for an object, humans naturally combine semantic intuition - reasoning about where the object is likely to be stored - with geometric awareness of what parts of the space are visible, occluded, or unexplored. Effective robot object search requires the same joint reasoning, yet existing methods rely on only one: geometric methods maintain principled spatial beliefs but lack deep semantic understanding, while language-model based methods leverage commonsense knowledge but maintain no explicit belief over space. We argue that jointly reasoning over semantic and geometric evidence in an explicit 3D belief enables human-like interactive object search that outperforms either modality alone. To test this claim, we build a system that accumulates per-object VLM plausibility scores and geometric occupancy evidence via Bayesian log-odds filtering into a unified 3D voxel belief field. High-belief regions in the combined belief field drive action selection at each step: taking a closer look from a different viewpoint, navigating toward an unexplored region of the workspace, or physically interacting with a closed cabinet. We deploy this system end-to-end on a bimanual mobile humanoid and find that it outperforms geometry-only search and LLM-based planning methods. Project website - https://skymanaditya1.github.io/objsearch-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-31T00:41:39Z",
-              "url": "https://arxiv.org/abs/2611.00499",
-              "pdf_url": "https://arxiv.org/pdf/2611.00499v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.00499v1/architecture-final.png",
-              "figure_caption": "Fig. 2: System overview. Given a natural-language query q q (e.g., “find the stapler” ) and an RGB-D observation I t I_{t} , ssf maintains two persistent structures: the object-based memory O O , which tracks object hypotheses and their per-object semantic log-odds, and the Belief Map B B , which fu",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://skymanaditya1.github.io/objsearch-website/"
-              }
             }
           ]
         },
@@ -4376,34 +4364,6 @@
               "links": {
                 "project": "https://yewr.github.io/epo"
               }
-            },
-            {
-              "id": "2611.00499",
-              "title": "Knowing Where to Look: Interactive Object Search via Spatial-Semantic Fusion",
-              "authors": [
-                "Aditya Agarwal",
-                "Lucy Cai",
-                "Kelly Lu",
-                "Travis Manderson",
-                "Nicholas Roy",
-                "Tomás Lozano-Pérez",
-                "Leslie Pack Kaelbling"
-              ],
-              "abstract": "When searching for an object, humans naturally combine semantic intuition - reasoning about where the object is likely to be stored - with geometric awareness of what parts of the space are visible, occluded, or unexplored. Effective robot object search requires the same joint reasoning, yet existing methods rely on only one: geometric methods maintain principled spatial beliefs but lack deep semantic understanding, while language-model based methods leverage commonsense knowledge but maintain no explicit belief over space. We argue that jointly reasoning over semantic and geometric evidence in an explicit 3D belief enables human-like interactive object search that outperforms either modality alone. To test this claim, we build a system that accumulates per-object VLM plausibility scores and geometric occupancy evidence via Bayesian log-odds filtering into a unified 3D voxel belief field. High-belief regions in the combined belief field drive action selection at each step: taking a closer look from a different viewpoint, navigating toward an unexplored region of the workspace, or physically interacting with a closed cabinet. We deploy this system end-to-end on a bimanual mobile humanoid and find that it outperforms geometry-only search and LLM-based planning methods. Project website - https://skymanaditya1.github.io/objsearch-website/",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-31T00:41:39Z",
-              "url": "https://arxiv.org/abs/2611.00499",
-              "pdf_url": "https://arxiv.org/pdf/2611.00499v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.00499v1/architecture-final.png",
-              "figure_caption": "Fig. 2: System overview. Given a natural-language query q q (e.g., “find the stapler” ) and an RGB-D observation I t I_{t} , ssf maintains two persistent structures: the object-based memory O O , which tracks object hypotheses and their per-object semantic log-odds, and the Belief Map B B , which fu",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://skymanaditya1.github.io/objsearch-website/"
-              }
             }
           ]
         },
@@ -4463,7 +4423,7 @@
           ]
         }
       ],
-      "total": 16
+      "total": 14
     },
     {
       "name": "NYU / Columbia / Princeton",
@@ -4563,35 +4523,6 @@
               "video_url": null,
               "links": {
                 "project": "https://panotac.github.io"
-              }
-            },
-            {
-              "id": "2610.42146",
-              "title": "Hierarchical World Models with Implicit Dynamics",
-              "authors": [
-                "Gaoyue Zhou",
-                "Yvonne Wu",
-                "Zichen Jeff Cui",
-                "Nicolas Ballas",
-                "Mido Assran",
-                "Lerrel Pinto",
-                "Yann LeCun"
-              ],
-              "abstract": "Planning with world models enables test-time adaptation for embodied agents, offering superior generalization over direct policy learning. However, long-horizon tasks remain hindered by cumulative errors and search complexity. Existing hierarchical methods often use rigid macro-actions or latent skills, leading to brittle representations and limited fine-grained control. We introduce ID-WM (Implicit Dynamics World Models), a hierarchical world model that decouples state-space reachability from local control. Our framework utilizes a high-level model to sample feasible transitions across the state manifold and a low-level world model as an inverse dynamics solver to ground these transitions into precise actions. This allows the planner to identify reachable subgoals without being constrained by low-level execution details. By prioritizing local physical feasibility over global behavioral patterns, ID-WM synthesizes novel long-horizon plans from short segments, transcending the specific behavioral modes seen during training. We demonstrate its effectiveness across three navigation and manipulation suites, achieving a 38.5% improvement over state-of-the-art policy and diffusion-based planners. Crucially, by leveraging this hierarchical structure to mitigate compounding errors, our approach yields a 135% performance gain over single-level world model MPC, particularly in complex, unseen configurations for long-horizon tasks. Videos can be viewed at https://id-wm.github.io",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-30T17:59:25Z",
-              "url": "https://arxiv.org/abs/2610.42146",
-              "pdf_url": "https://arxiv.org/pdf/2610.42146v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.42146v1/idwm_teaser.png",
-              "figure_caption": "Figure 1: Overview of ID-WM . Our hierarchical planning framework decouples state-space reachability from local control, eliminating the reliance on task-specific value functions or pre-trained policies. Planning proceeds in two interleaved stages: (1) high-level planning, which discovers a sequence",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://id-wm.github.io"
               }
             }
           ]
@@ -4754,35 +4685,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.42146",
-              "title": "Hierarchical World Models with Implicit Dynamics",
-              "authors": [
-                "Gaoyue Zhou",
-                "Yvonne Wu",
-                "Zichen Jeff Cui",
-                "Nicolas Ballas",
-                "Mido Assran",
-                "Lerrel Pinto",
-                "Yann LeCun"
-              ],
-              "abstract": "Planning with world models enables test-time adaptation for embodied agents, offering superior generalization over direct policy learning. However, long-horizon tasks remain hindered by cumulative errors and search complexity. Existing hierarchical methods often use rigid macro-actions or latent skills, leading to brittle representations and limited fine-grained control. We introduce ID-WM (Implicit Dynamics World Models), a hierarchical world model that decouples state-space reachability from local control. Our framework utilizes a high-level model to sample feasible transitions across the state manifold and a low-level world model as an inverse dynamics solver to ground these transitions into precise actions. This allows the planner to identify reachable subgoals without being constrained by low-level execution details. By prioritizing local physical feasibility over global behavioral patterns, ID-WM synthesizes novel long-horizon plans from short segments, transcending the specific behavioral modes seen during training. We demonstrate its effectiveness across three navigation and manipulation suites, achieving a 38.5% improvement over state-of-the-art policy and diffusion-based planners. Crucially, by leveraging this hierarchical structure to mitigate compounding errors, our approach yields a 135% performance gain over single-level world model MPC, particularly in complex, unseen configurations for long-horizon tasks. Videos can be viewed at https://id-wm.github.io",
-              "categories": [
-                "cs.RO",
-                "cs.AI"
-              ],
-              "published": "2026-10-30T17:59:25Z",
-              "url": "https://arxiv.org/abs/2610.42146",
-              "pdf_url": "https://arxiv.org/pdf/2610.42146v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2610.42146v1/idwm_teaser.png",
-              "figure_caption": "Figure 1: Overview of ID-WM . Our hierarchical planning framework decouples state-space reachability from local control, eliminating the reliance on task-specific value functions or pre-trained policies. Planning proceeds in two interleaved stages: (1) high-level planning, which discovers a sequence",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://id-wm.github.io"
-              }
             }
           ]
         },
@@ -4979,7 +4881,7 @@
           ]
         }
       ],
-      "total": 19
+      "total": 17
     },
     {
       "name": "University of Washington",
@@ -5012,8 +4914,8 @@
               ],
               "published": "2026-12-08T21:56:12Z",
               "url": "https://arxiv.org/abs/2612.14021",
-              "pdf_url": "https://arxiv.org/pdf/2612.14021v1",
-              "comment": "",
+              "pdf_url": "https://arxiv.org/pdf/2612.14021v2",
+              "comment": "v2: adds detailed experimental steps on the sim-to-real handling of proprioception at deployment (Appendix C)",
               "figure_url": "https://arxiv.org/html/2612.14021v1/method.png",
               "figure_caption": "Figure 2 : RobotDLSS framework. Input frames from any number of cameras and reference images are encoded into tokens; G-buffers, instance masks and camera parameters are optional inputs (dotted boxes). Each of the N N backbone blocks attends within each view, across views, and to the references, wit",
               "figure_source": "html",
@@ -6093,39 +5995,11 @@
               "links": {
                 "project": "https://end2end-latent-action.github.io/"
               }
-            },
-            {
-              "id": "2611.00314",
-              "title": "Decentralized Multi-Agent Coordination and Communication in Shared Codebases",
-              "authors": [
-                "Rishabh Mediratta",
-                "Lingyun Xiao",
-                "Peter Stone",
-                "Joydeep Biswas",
-                "Elias Stengel-Eskin"
-              ],
-              "abstract": "Coding agents working in shared repositories may receive separate, independently-motivated requests from human developers, creating a setting that is multi-agent by necessity. When this scenario happens, their individual implementations may work separately but conflict when combined. To study this setting, we introduce ParallACT, a benchmark of orchestrator-free multi-agent coding tasks. ParallACT contains both complementary and contradictory tasks. In complementary tasks, each agent's task is separately useful and implementations must share an interface to be productively combined. In contradictory pairs, both agents' tasks require editing the same code in incompatible ways, and naively combining independent solutions fails to produce a useful implementation. We compare a single-agent oracle given the combined set of tasks against multi-agent settings that vary execution order, visibility, awareness of other agents, and access to a communication channel. We find that the oracle solves most tasks while parallel agents perform substantially worse. Their performance drop is notable for complementary tasks, and particularly sharp for contradictory tasks (e.g., from 62% to 16% for Claude Code with Claude Opus 4.8) where merged code typically satisfies only one specification, and the same gap appears in all six further configurations pairing two agent harnesses with three open-weight models. Simply telling an agent that a peer exists does not help significantly, and giving agents access to a communication channel recovers only a small part of the performance, at an additional token cost. ParallACT thus identifies and isolates a core challenge that will become more common as multi-agent coding by independent principals becomes standard, and provides a controlled test of which coordination strategies help, and at what cost.",
-              "categories": [
-                "cs.AI",
-                "cs.CL",
-                "cs.MA"
-              ],
-              "published": "2026-10-30T19:36:54Z",
-              "url": "https://arxiv.org/abs/2611.00314",
-              "pdf_url": "https://arxiv.org/pdf/2611.00314v1",
-              "comment": "First two authors contributed equally. Project Page: https://lingyunxiao18.github.io/ParallACT/",
-              "figure_url": "https://arxiv.org/html/2611.00314v1/figure-1.png",
-              "figure_caption": "Figure 1: Centralized and decentralized assignment of coding tasks, illustrated with two sorting requirements: A requests case-insensitive sorting, while B requests support for descending order. Left: a central planner sees both requirements and coordinates edits to a single sorting call that combin",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://lingyunxiao18.github.io/ParallACT/"
-              }
             }
           ]
         }
       ],
-      "total": 21
+      "total": 20
     },
     {
       "name": "ETH Zürich / TU Darmstadt",
@@ -6135,6 +6009,33 @@
         {
           "name": "Marco Hutter",
           "papers": [
+            {
+              "id": "2612.18819",
+              "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+              "authors": [
+                "Gilbert Tanner",
+                "Matthias Heyrman",
+                "Mayank Mittal",
+                "Shengzhi Wang",
+                "Marco Hutter"
+              ],
+              "abstract": "Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present DexAnchor, a video-to-robot system built around a relation-space retargeter that preserves these interactions across embodiments. The retargeter transfers semantic surface anchors from a parametric human model to the robot's own surface geometry. It then maps distances between anchor pairs so that contact is preserved while larger separations scale with reach. A sparse whole-trajectory optimization uses these relational targets to generate smooth motions while accounting for joint limits and self-collision. DexAnchor combines this with fused body and hand reconstruction from monocular video and a gloss-conditioned policy covering 5,348 signs, and we demonstrate execution on a physical humanoid. Compared to prior baselines, DexAnchor reaches 77% of the labeled body contacts against 50%, with contact error 41 to 60% lower in every relation class, while matching them on standard whole-body metrics. We further demonstrate the applicability of the same retargeting formulation to conversational co-speech gestures and two additional humanoid embodiments. Additional material can be found at: https://leggedrobotics.github.io/dexanchor/",
+              "categories": [
+                "cs.RO",
+                "cs.CV"
+              ],
+              "published": "2026-12-11T16:57:15Z",
+              "url": "https://arxiv.org/abs/2612.18819",
+              "pdf_url": "https://arxiv.org/pdf/2612.18819v1",
+              "comment": "9 pages, 8 figures, 6 tables. Project page: https://leggedrobotics.github.io/dexanchor/",
+              "figure_url": "thumbs/2612.18819.jpg",
+              "figure_caption": "论文首页预览",
+              "figure_source": "pdf",
+              "video_url": null,
+              "links": {
+                "project": "https://leggedrobotics.github.io/dexanchor/"
+              }
+            },
             {
               "id": "2612.15247",
               "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
@@ -6514,31 +6415,6 @@
               "comment": "Submitted to the 2027 IEEE International Conference on Robotics and Automation (ICRA 2027)",
               "figure_url": "https://arxiv.org/html/2611.01197v1/methods-overview.png",
               "figure_caption": "Fig. 1: Perception-in-the-loop system. Simulation uses analytic projection and perception randomization to produce bounding-box histories; hardware uses onboard RGB and a fine-tuned detector. The temporal estimator predicts relative ball position and a binary threat flag. The policy block denotes th",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
-            },
-            {
-              "id": "2610.41456",
-              "title": "SAFARI: Semantic- And Frontier-driven Autonomous Risk Inspection",
-              "authors": [
-                "Ugur Kafkasyali",
-                "Mihnea Toader",
-                "Julia Richter",
-                "Turcan Tuna",
-                "Cesar Cadena",
-                "Marco Hutter"
-              ],
-              "abstract": "Robotic exploration can reduce human exposure to hazardous environments by autonomously searching unknown areas for objects of interest while constructing a complete, risk-aware map. However, existing autonomous exploration approaches typically prioritize geometric coverage or information gain, without explicitly coupling semantic object detection and the risk associated with operating near potentially hazardous objects. Moreover, many systems have been demonstrated primarily in simulation or controlled environments, leaving limited validation of risk-aware semantic exploration in complex, unstructured field settings. To address this gap, we propose SAFARI, a framework that treats object detection as a native channel of a unified probabilistic map, thereby jointly informing exploration and planning with both geometric and semantic evidence. We evaluated SAFARI in 11 missions across three field sites on a quadruped platform. The framework achieved an average coverage of 98.7% of the accessible mission area, without operator intervention for 97.6% of mission time, and detected objects with characteristic dimensions as small as 15cm. Lastly, through ablation studies and a detailed analysis of system behavior, we show that object-size awareness and safety-aware path planning are crucial for effective hazardous-object search.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-30T09:01:50Z",
-              "url": "https://arxiv.org/abs/2610.41456",
-              "pdf_url": "https://arxiv.org/pdf/2610.41456v1",
-              "comment": "First two listed authors have equal contribution. Submitted to IEEE Transactions on Field Robotics",
-              "figure_url": "https://arxiv.org/html/2610.41456v1/paper_overview_draft.png",
-              "figure_caption": "Figure 1: Illustration of the mission setup. Given a bounded region, the robot autonomously explores, while simultaneously detecting and avoiding collision with objects of potential interest. (A) Third-person view of an ANYbotics ANYmal D approaching and correctly detecting two OPIs: a trash can and",
               "figure_source": "html",
               "video_url": null,
               "links": {}
@@ -8278,30 +8154,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.42106",
-              "title": "Hard Constraint Projection in a Physics Informed Neural Network (Burgers)",
-              "authors": [
-                "Miranda J S Horne",
-                "Peter K Jimack",
-                "Amirul Khan",
-                "He Wang"
-              ],
-              "abstract": "Physics informed machine learning provides a framework to study and simulate fluid dynamics, potentially at a fraction of the computational cost of traditional numerical methods, with the goal of improving the explainability, accuracy and robustness of purely data driven machine learning methods. In this work, we extend the hard constraint projection (HCP) method developed by Chen et al. [Journal of Computational Physics, 445, 110624, 2021] from a linear partial differential equation (PDE) to a nonlinear PDE: the 1D Burgers' equation. To strictly impose a discrete approximation of the governing equation, the Burgers' equation is first locally discretised (using a finite difference stencil) then decomposed into a constraint matrix and a prediction matrix. Using tools from linear algebra, the constraint matrix is used to construct a projection matrix. A physics informed neural network (PINN) [Raissi et al. Journal of Computational Physics, 378, 686, 2019] is used to predict the velocity, and a final unlearnable layer projects the velocity prediction to the hyperplane of exact solutions to a discretised form of the Burgers' equation. Our initial results indicate that the HCP-PINN initially trains similarly to an equivalent PINN, and as the PINN loss plateaus, the HCP-PINN loss continues to decline. When tested on a previously unseen uniform grid of points covering the domain, the HCP-PINN exhibits higher accuracy, converging to a data error approximately an order of magnitude lower than the comparable PINN. We also observe that the inclusion of the HCP layer results in better observance of the governing PDE. Our findings suggest that the HCP-PINN can be more robust to the selection of physics collocation points, and less dependent on collocation point quantity.",
-              "categories": [
-                "physics.flu-dyn",
-                "cs.LG"
-              ],
-              "published": "2026-10-30T17:47:01Z",
-              "url": "https://arxiv.org/abs/2610.42106",
-              "pdf_url": "https://arxiv.org/pdf/2610.42106v1",
-              "comment": "6 pages, 3 figures, In proceedings of 1st international Symposium on AI and Fluid Mechanics 2025 (Paper No. S11P2)",
-              "figure_url": "https://arxiv.org/html/2610.42106v1/figures/42_archi_hat.png",
-              "figure_caption": "Figure 1 : HCP-PINN architecture. The left box is the FFNN with learnable weights and biases, and the right box is the unlearnable HCP.",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -8834,37 +8686,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2610.41663",
-              "title": "ResMerge: Residual Policy Learning and Merging for Continual Adaptation of Pre-trained Robot Policies",
-              "authors": [
-                "Kefei Zhu",
-                "Lingyun Xu",
-                "Yue Xin",
-                "Xiaoqi Li",
-                "Caixin Guo",
-                "Xincheng Du",
-                "Yuanpei Chen",
-                "Yaodong Yang",
-                "Hao Dong"
-              ],
-              "abstract": "Continual adaptation to new tasks is essential for robots deployed in the real world, but adapting pre-trained policies remains challenging due to parameter growth and the need for continual demonstration collection. Parameter-Efficient Continual Fine-Tuning (PECFT) isolates task-specific updates, but adapter-per-task designs require demonstrations and grow with the task set. We propose ResMerge, a two-stage framework that learns mergeable residual policies atop a frozen pre-trained policy: residual reinforcement learning (RL) acquires task-specific corrections without additional expert demonstrations during adaptation, and parameter-space merging consolidates compatible residuals to reduce stored parameters. We introduce Residual-Field Consistency (RFC), a simple, bounded, and interpretable metric that assesses compatibility in residual action-field space by comparing correction direction and magnitude. Experiments on LIBERO across two backbones and on a real-world Franka robot show improved continual learning performance over strong PECFT baselines, while selective merging reduces the residual-parameter footprint. Project website: https://resmerge.github.io/.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-10-30T12:33:47Z",
-              "url": "https://arxiv.org/abs/2610.41663",
-              "pdf_url": "https://arxiv.org/pdf/2610.41663v1",
-              "comment": "9 pages. Code: https://github.com/ResMerge/resmerge-official",
-              "figure_url": "https://arxiv.org/html/2610.41663v1/Method_new_sliced.png",
-              "figure_caption": "Fig. 2: ResMerge framework. In the Learn stage, a LoRA-parameterized residual policy R cand R_{\\text{cand}} is trained on the new task via residual RL with π base \\pi_{\\text{base}} frozen. In the Merge stage, R cand R_{\\text{cand}} is merged into the most compatible existing expert when their Residu",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {
-                "project": "https://resmerge.github.io/",
-                "code": "https://github.com/ResMerge/resmerge-official"
-              }
             }
           ]
         },
@@ -9153,6 +8974,41 @@
           "name": "Huazhe Xu",
           "papers": [
             {
+              "id": "2612.19032",
+              "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+              "authors": [
+                "Juncheng Mu",
+                "Chengyu Bai",
+                "Longfei Li",
+                "Chenxiao Zhang",
+                "Youliang Zhang",
+                "Shaoting Qiao",
+                "Heyuan Yao",
+                "Hao Luo",
+                "Zhilong Zhang",
+                "Guanghao Li",
+                "Shanghang Zhang",
+                "Boyi Li",
+                "Huazhe Xu",
+                "Qian Wang"
+              ],
+              "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-11T18:59:17Z",
+              "url": "https://arxiv.org/abs/2612.19032",
+              "pdf_url": "https://arxiv.org/pdf/2612.19032v1",
+              "comment": "28 pages, 13 figures. Project page: https://visual-thought-action-model.github.io/",
+              "figure_url": "https://arxiv.org/html/2612.19032v1/teaser.png",
+              "figure_caption": "Fig. 1: Visual Thought links video planning, feedback control, and robot learning. The video expert generates a visual plan, the IDM expert compiles it into action-grounded plan memory, and the VLA expert uses that memory and live observations to predict action chunks. (a) A robot follows different ",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://visual-thought-action-model.github.io/"
+              }
+            },
+            {
               "id": "2612.13002",
               "title": "PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience",
               "authors": [
@@ -9297,7 +9153,7 @@
           ]
         }
       ],
-      "total": 71
+      "total": 70
     },
     {
       "name": "工业界研究团队",
