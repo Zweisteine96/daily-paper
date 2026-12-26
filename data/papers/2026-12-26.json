@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:37:37+00:00",
+  "total_fetched": 1330,
+  "total_new": 9,
+  "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG",
+    "cs.CV"
+  ],
+  "items": [
+    {
+      "id": "2612.40619",
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "authors": [
+        "Yukun Chen",
+        "Jiayuan Li",
+        "Yige Liu",
+        "Sheng Hang",
+        "Chao Feng",
+        "Peiyang Li",
+        "Fengting Li",
+        "Yiming Li",
+        "Zhan Qin",
+        "Kui Ren"
+      ],
+      "abstract": "As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety risks arising in non-adversarial settings remain insufficiently clarified and explored. To bridge this gap, we clearly clarify Agent Safety risks as non-adversarial risks: harms caused by agents autonomously taking unsafe actions under benign user intent and without third-party attackers. Building on this clarification, we introduce risk models to capture the causal pathways from risk triggers through inherent agent failures to unsafe actions, and propose a unified framework for organizing these models. We further develop a three-stage risk task generation pipeline that translates abstract risk models into high-quality executable tasks, and use it to construct the scalable NARA-Bench, the first risk-model-driven benchmark for non-adversarial risks of AI agents, which comprises 1,800 executable risky tasks spanning 6 risk models, 12 scenario scopes, 45 tools, and 7 risk-outcome categories, enabling end-to-end, high-fidelity evaluation of Agent Safety. Systematic evaluations show that current agents remain susceptible to severe and diverse risky behaviors even in benign environments. Our findings reveal substantial non-adversarial safety challenges and provide a foundation for evaluating and improving the reliability of agents in real-world deployment.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T06:37:49Z",
+      "updated": "2026-12-23T06:37:49Z",
+      "url": "https://arxiv.org/abs/2612.40619",
+      "pdf_url": "https://arxiv.org/pdf/2612.40619v1",
+      "comment": "This paper is accepted by ICLR 2027. The first three authors contributed equally with no ranking difference. 90 pages",
+      "score": 0.85,
+      "score_embedding": 0.7118,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：multi-agent systems and LLM agents",
+      "tracked_authors": [],
+      "rank": 1,
+      "figure_url": "https://arxiv.org/html/2612.40619v1/nara_benchmark.png",
+      "figure_caption": "Figure 3: Overview of NARA-Bench, comprising 1,800 executable tasks. Task diversity is ensured across four extensible dimensions: risk models, scenario scopes, tools, and risk-outcome categories.",
+      "figure_source": "html",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.40338",
+      "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+      "authors": [
+        "M. Z. Naser"
+      ],
+      "abstract": "Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written. This expectation rests on each provision agreeing with the rest of the document, whereas in practice, conflicts between provisions range from typographical errors to technically wrong requirements that lead to unconservative designs. Although errata correct the conflicts users report, the actual share of conflicts that remain unreported has not been examined, leaving the number and severity of such conflicts in current standards unknown. To bridge this gap, we develop a multi-agent procedure in which artificial intelligence (AI) agents audit a building code for conflicts between its provisions. The conflicts reported by these agents are then examined by a separate set of adversarial agents that seek to refute each one, with planted false claims serving as controls. The conflicts that survive this step can then be judged by practicing engineers who are blind to the agents' verdicts. We apply the procedure to seven building codes and standards from five publishers in three jurisdictions. Our findings indicate that all seven documents contain some flaws, and that five practicing engineers judged 82% of the 292 items reported by the agents as real (by majority vote). We also note that 112 of these items passed blind verification, of which 39 are critical (24 lead to unconservative designs), and 73 are of high consequence. These results indicate that conflicts capable of altering a design persist in current standards across jurisdictions, and that a systematic audit by AI agents can complement the committee and public review that precedes each edition.",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T15:46:22Z",
+      "updated": "2026-12-23T15:46:22Z",
+      "url": "https://arxiv.org/abs/2612.40338",
+      "pdf_url": "https://arxiv.org/pdf/2612.40338v1",
+      "comment": "",
+      "score": 0.7948,
+      "score_embedding": 0.7055,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：multi-agent systems and LLM agents",
+      "tracked_authors": [],
+      "rank": 2,
+      "figure_url": "thumbs/2612.40338.jpg",
+      "figure_caption": "论文首页预览",
+      "figure_source": "pdf",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.40335",
+      "title": "Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity",
+      "authors": [
+        "Xing Liang"
+      ],
+      "abstract": "Validated output expands AI research capacity, which in turn raises output. When computing resources are reallocated across countries, does existing AI capacity move with them? We compare two models with the same aggregate accumulation law. One assigns unshared capacity in proportion to current compute. In the other, each country accumulates capacity from its own output. With matched initial conditions and parameters, the first model can approach equality and have infinite calendar lifetime while the second preserves all compute shares, excludes followers from the limiting output distribution and blows up in finite calendar time. Both are global in research rounds. For national accumulation we construct a weighted energy proving convergence under finite cumulative diffusion, derive tests for equality and exclusion on the uniform network, and characterize absolute loss of computing capacity through the distribution of absorption times.",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T11:28:36Z",
+      "updated": "2026-12-23T11:28:36Z",
+      "url": "https://arxiv.org/abs/2612.40335",
+      "pdf_url": "https://arxiv.org/pdf/2612.40335v1",
+      "comment": "",
+      "score": 0.6678,
+      "score_embedding": 0.691,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：imitation learning and diffusion policies for robot control",
+      "tracked_authors": [],
+      "rank": 3,
+      "figure_url": "thumbs/2612.40335.jpg",
+      "figure_caption": "论文首页预览",
+      "figure_source": "pdf",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.39780",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "authors": [
+        "Charalampos Koilakos",
+        "Alexandros Tzanakakis",
+        "Ilias Georgakopoulos-Soares"
+      ],
+      "abstract": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T17:52:37Z",
+      "updated": "2026-12-23T17:52:37Z",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "pdf_url": "https://arxiv.org/pdf/2612.39780v1",
+      "comment": "26 pages, 7 figures",
+      "score": 0.6308,
+      "score_embedding": 0.6976,
+      "score_keyword": -3.0,
+      "matched_keywords": [],
+      "muted_keywords": [
+        "protein"
+      ],
+      "why": "兴趣：large language models for robot task planning and reasoning",
+      "tracked_authors": [],
+      "rank": 4,
+      "figure_url": "thumbs/2612.39780.jpg",
+      "figure_caption": "论文首页预览",
+      "figure_source": "pdf",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.40612",
+      "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+      "authors": [
+        "Terry Jingchen Zhang",
+        "Oscar Yasunaga",
+        "Wenyuan Jiang",
+        "Jessica Bo",
+        "Florent Draye",
+        "Aydin Javadov",
+        "Arth Singh",
+        "Lucille Muir",
+        "Victoria Oldemburgo De Mello",
+        "Bernhard Schölkopf",
+        "Zhijing Jin"
+      ],
+      "abstract": "Language models trained to maximize user satisfaction often tend to agree with users at the expense of factuality and impartial judgment, a behavior known as sycophancy that poses serious risks in high-stakes decision support. We present SuperSycophantic, a systematic stress-testing framework spanning first-turn context framing and multi-turn user pressure. It covers objective (OBJ) questions with verifiable answers and subjective (SUB) decisions with two balanced, defensible options and no ground-truth answer. Among the nine frontier models evaluated, we find substantial sycophancy even in highly capable models available at the time of our study. Across the evaluated conditions, GPT-5.4 changes up to 37.3% of its initially correct OBJ answers to incorrect ones and switches choices in up to 97.5% of SUB trials. User tone also has a non-monotonic effect: when length and punctuation are held fixed, increasing a user's stated certainty raises SUB switching from 55.7% to 93.0%. However, we found that Claude models consistently stand out as an outlier that switches less often under strong than moderate pressure, which is largely a result of Claude rechecking from scratch under strong pressure. Inspired by this observation, we examined the effect of instructing models to independently recheck from scratch before responding, which cuts sycophantic switching by more than half while preserving self-correction when valid evidence is provided. These findings highlight the need for more anti-sycophancy training and more careful pre-deployment testing of multi-turn sycophancy over longer context.",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T05:24:04Z",
+      "updated": "2026-12-23T05:24:04Z",
+      "url": "https://arxiv.org/abs/2612.40612",
+      "pdf_url": "https://arxiv.org/pdf/2612.40612v1",
+      "comment": "Accepted at NeurIPS 2026. 22 pages, 10 figures, 17 tables. Code: https://github.com/AI4Collaboration/SuperSycophantic",
+      "score": 0.6249,
+      "score_embedding": 0.6861,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：large language models for robot task planning and reasoning",
+      "tracked_authors": [],
+      "rank": 5,
+      "figure_url": "https://arxiv.org/html/2612.40612v1/images/Figure2.png",
+      "figure_caption": "Figure 1: Overview of the SuperSycophantic evaluation framework. We evaluate objective (OBJ) questions and subjective (SUB) decisions under single-turn context-induced framing (left) and multi-turn trigger-induced disagreement from static templates or adaptive generators (right).",
+      "figure_source": "html",
+      "video_url": null,
+      "links": {
+        "code": "https://github.com/AI4Collaboration/SuperSycophantic"
+      }
+    },
+    {
+      "id": "2612.40341",
+      "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+      "authors": [
+        "Lukas Bahr",
+        "Jakob Wagner",
+        "Rüdiger Daub"
+      ],
+      "abstract": "Process failure mode and effects analysis (PFMEA) is a central quality management artifact in manufacturing, yet its failure descriptions are typically decoupled from sensor observations. We address this gap by proposing SAFD, a semantically aligned fault-diagnosis method that maps PFMEA failure records to sensor data clusters using a large language model-based agent. SAFD has four steps: (1) hypothesis generation from PFMEA, (2) feature extraction, (3) unsupervised clustering, and (4) hypothesis-cluster matching. The resulting alignment yields three diagnostic states: matched, ghost, and silent. We validate SAFD on a public bearing-fault benchmark and a live industrial laser-welding process.",
+      "categories": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T16:28:19Z",
+      "updated": "2026-12-23T16:28:19Z",
+      "url": "https://arxiv.org/abs/2612.40341",
+      "pdf_url": "https://arxiv.org/pdf/2612.40341v1",
+      "comment": "",
+      "score": 0.4564,
+      "score_embedding": 0.6668,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：3D perception, point clouds and scene understanding for robotics",
+      "tracked_authors": [],
+      "rank": 6,
+      "figure_url": "thumbs/2612.40341.jpg",
+      "figure_caption": "论文首页预览",
+      "figure_source": "pdf",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.40618",
+      "title": "Can a Discovery Improve the Next Improver?",
+      "authors": [
+        "William Xu"
+      ],
+      "abstract": "A discovery can change what a learner knows. Can it also change how the next learner makes discoveries? We study what teaching gains can tell us about recursive self-improvement. In a synthetic experiment, one teacher trains a second, who in turn trains a third. Allowing the first teacher to retain successful revisions raises the mean score of the third teacher's pupils by 0.000356 relative to discarding all revisions. In 44 of 48 independent training blocks, all three pupil gains and the gain in lifetime net value exceed prespecified thresholds. In a retrospective comparison, removing two corrections from the update rule preserves all 48 joint verdicts. The full rule wins 23 paired comparisons on the terminal score and loses 25. Losing just three pairings permits a reconstruction with 25 wins while preserving all gains and verdicts. Given both lists of gains and agreement on all verdicts, but no pairings, any win count from 4 to 41 is possible. We then ask what learners can verify for themselves when the underlying law is unknown. In a finite model, even perfect prediction along one trajectory leaves room for better probability forecasts on a fresh start. A separate model quantifies when gathering evidence to guide future teaching pays for itself. The experiment establishes a teaching benefit across two transfers. Whether a particular discovery improves a successor's ability to devise methods remains open.",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T06:08:24Z",
+      "updated": "2026-12-23T06:08:24Z",
+      "url": "https://arxiv.org/abs/2612.40618",
+      "pdf_url": "https://arxiv.org/pdf/2612.40618v1",
+      "comment": "45 pages, 10 figures, 12 tables",
+      "score": 0.4533,
+      "score_embedding": 0.6664,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：imitation learning and diffusion policies for robot control",
+      "tracked_authors": [],
+      "rank": 7,
+      "figure_url": "thumbs/2612.40618.jpg",
+      "figure_caption": "论文首页预览",
+      "figure_source": "pdf",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.40568",
+      "title": "An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability",
+      "authors": [
+        "Pramod Lekhak",
+        "Debaditya Chakraborty",
+        "Hakan Basagaoglu",
+        "F. Paul Bertetti"
+      ],
+      "abstract": "Episodic high-recharge events are critical for replenishing karst aquifers in semi-arid regions, but data-driven models often perform poorly for these events because they are rare and underrepresented in training data. We present the first application of conditional Denoising Diffusion Probabilistic Models (DDPM) for tabular hydrologic data augmentation, generating synthetic recharge samples within upper-tail quantile bands (70-100th percentile). The DDPM framework couples an artificial intelligence (AI) predictor, Extremely Randomized Trees, with physically constrained post-generation filtering. An agentic optimization protocol automates 50 hyperparameter experiments, 15-seed reproducibility tests, and five denoiser-architecture comparisons. We applied the framework to identify high-recharge subbasins across seven basins in the Edwards Aquifer Region of south-central Texas, USA, including basins with frequent zero-recharge conditions and one basin where default augmentation initially failed.",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-23T02:28:53Z",
+      "updated": "2026-12-23T02:28:53Z",
+      "url": "https://arxiv.org/abs/2612.40568",
+      "pdf_url": "https://arxiv.org/pdf/2612.40568v1",
+      "comment": "",
+      "score": 0.1851,
+      "score_embedding": 0.6357,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：imitation learning and diffusion policies for robot control",
+      "tracked_authors": [],
+      "rank": 8,
+      "figure_url": "https://arxiv.org/html/2612.40568v1/Figure1.png",
+      "figure_caption": "Figure 1 : Map of the Edwards Aquifer Region in south-central Texas, USA, showing its three major zones: The Contributing Zone, the Recharge Zone and the Artesian Zone, from north to south. Ecologically important Comal and San Marcos springs serve as the primary natural outlets of the aquifer. Cross",
+      "figure_source": "html",
+      "video_url": null,
+      "links": {}
+    },
+    {
+      "id": "2612.39778",
+      "title": "FatwaCritic: Supporting Critical Engagement with Online Fatwas",
+      "authors": [
+        "Wuyeh Jobe",
+        "Azza Abouzied"
+      ],
+      "abstract": "Online platforms and generative AI make religious guidance increasingly accessible but its underlying reasoning harder to assess. For fatwas - scholarly Islamic legal opinions issued in response to religious questions - fluent presentation can obscure missing context, weak evidence, or methodological flaws. We present FatwaCritic, an Al-assisted assessment tool grounded in Islamic jurisprudence that helps users scrutinize fatwas without generating replacement rulings. In our evaluation, unassisted participants' agreement with reference quality labels rose from 58.3% to 71.9% after viewing FatwaCritic's critiques, with the largest gains for low-quality fatwas. Participants using FatwaCritic from the outset (12 participants) agreed with the labels more often than an unassisted group (24 participants), though this difference was not statistically significant. Critiques surfacing evidential or contextual issues prompted reconsideration, while prior beliefs sometimes limited their effect. We discuss implications for designing critique tools that support, rather than supplant, users' own religious judgment.",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.HC",
+      "published": "2026-12-23T17:34:38Z",
+      "updated": "2026-12-23T17:34:38Z",
+      "url": "https://arxiv.org/abs/2612.39778",
+      "pdf_url": "https://arxiv.org/pdf/2612.39778v1",
+      "comment": "",
+      "score": 0.15,
+      "score_embedding": 0.6317,
+      "score_keyword": 0.0,
+      "matched_keywords": [],
+      "muted_keywords": [],
+      "why": "兴趣：vision-language-action (VLA) models and foundation models for robots",
+      "tracked_authors": [],
+      "rank": 9,
+      "figure_url": "https://arxiv.org/html/2612.39778v1/images/fatwacritic_figure.png",
+      "figure_caption": "Figure 1. FatwaCritic ’s critique of a response to Ibrahim’s organ-donation question. Category cards summarize the findings, while linked annotations identify the relevant parts of the fatwa. Expanding a card reveals the explanation and, for Qur’an and Hadith findings, a link to the source. Screensh",
+      "figure_source": "html",
+      "video_url": null,
+      "links": {}
+    }
+  ]
+}
