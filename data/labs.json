@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T14:42:59+00:00",
-  "day": "2026-12-30",
+  "updated": "2026-12-31T14:54:42+00:00",
+  "day": "2026-12-31",
   "days_back": 45,
-  "total": 229,
+  "total": 230,
   "labs": [
     {
       "name": "UC Berkeley",
@@ -1564,6 +1564,56 @@
         {
           "name": "Chelsea Finn",
           "papers": [
+            {
+              "id": "2612.49083",
+              "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+              "authors": [
+                "Anikait Singh",
+                "Chelsea Finn",
+                "Aviral Kumar",
+                "Rémi Munos"
+              ],
+              "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+              "categories": [
+                "cs.LG",
+                "cs.AI",
+                "cs.CL",
+                "cs.MA"
+              ],
+              "published": "2026-12-30T18:41:28Z",
+              "url": "https://arxiv.org/abs/2612.49083",
+              "pdf_url": "https://arxiv.org/pdf/2612.49083v1",
+              "comment": "Accepted to ICLR 2027",
+              "figure_url": "https://arxiv.org/html/2612.49083v1/fig1_cleaner.png",
+              "figure_caption": "Figure 1: Overview of Meta-Rubrics . Given a small support set of interaction data for a new task, a rubric generator produces task-specific evaluation criteria. An LLM judge applies the rubric to score candidate trajectories. During training, the rubric generator and judge are optimized so that the",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
+            {
+              "id": "2612.48606",
+              "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+              "authors": [
+                "Sooyoung Ryu",
+                "Yinpei Dai",
+                "Yilun Du",
+                "Chelsea Finn",
+                "Yuejiang Liu"
+              ],
+              "abstract": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+              "categories": [
+                "cs.RO"
+              ],
+              "published": "2026-12-30T15:09:38Z",
+              "url": "https://arxiv.org/abs/2612.48606",
+              "pdf_url": "https://arxiv.org/pdf/2612.48606v1",
+              "comment": "",
+              "figure_url": "https://arxiv.org/html/2612.48606v1/forward-inverse.png",
+              "figure_caption": "Figure 2: Forward policy learning and inverse memory modeling. (a) Given memory annotations m ~ \\tilde{m} , the policy π θ \\pi_{\\theta} updates memory and predicts actions one step at a time. (b) Given the observations and actions from a complete demonstration, the annotator α ϕ \\alpha_{\\phi} infers",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {}
+            },
             {
               "id": "2612.31577",
               "title": "Scaling Embodiments for Robot Manipulation",
@@ -3175,7 +3225,7 @@
           ]
         }
       ],
-      "total": 44
+      "total": 46
     },
     {
       "name": "Carnegie Mellon University",
@@ -4174,32 +4224,11 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.20202",
-              "title": "DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use",
-              "authors": [
-                "Beining Han",
-                "Jia Deng"
-              ],
-              "abstract": "Sim-to-real RL has achieved impressive results in dexterous manipulation but remains limited to tasks with accurate rigid-body simulation. However, these methods cannot be applied to skills that involve deformable and particles, with which the simulation speed will become too slow for large-scale RL learning. We present DAPPT, a sim-to-real framework for end-to-end dexterous tool-use manipulation skills, e.g., sand scooping, play-dough rod-rolling, without simulating non-rigid materials. Our method learns a domain-aware RL policy by tracking procedural trajectories parameterized by domain parameters, and distills it into an end-to-end domain-aware sensorimotor policy. Furthermore, explicit domain represen-tation enables fast selection of domain parameters that can maximize downstream task performance. We evaluate DAPPT end-to-end on six dexterous manipulation tasks, including sand scooping, play-dough rod-rolling, sand scraping, mouse-wheel scrolling, dispenser pressing, and spray triggering. Our method achieves 1.5-3.8x in task metrics through the best domain parameter and transfers zero-shot to the real world.",
-              "categories": [
-                "cs.RO"
-              ],
-              "published": "2026-11-15T18:58:02Z",
-              "url": "https://arxiv.org/abs/2611.20202",
-              "pdf_url": "https://arxiv.org/pdf/2611.20202v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.20202v1/figures/all_tasks_best.png",
-              "figure_caption": "Fig. 1 : DAPPT learns dexterous skills on the 19-dof hand-arm system in rigid-body simulation and zero-shot transfer to the real-world. We evaluate on 6 dexterous manipulation tasks. The left 3 skills are scraping sand, rod-rolling play-dough, and scooping sand. The right 3 are manipulating articula",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         }
       ],
-      "total": 17
+      "total": 16
     },
     {
       "name": "University of Washington",
@@ -5767,28 +5796,6 @@
               "figure_source": "html",
               "video_url": null,
               "links": {}
-            },
-            {
-              "id": "2611.20452",
-              "title": "XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute",
-              "authors": [
-                "Nico Bohlinger",
-                "Jan Peters"
-              ],
-              "abstract": "We present XMimic and XSoma, which learn humanoid motion tracking and locomotion on rough terrain in under a minute of training. Both follow SuperMimic, which learns a world model of the robot and optimizes the policy with analytic gradients through short rollouts imagined in this model. Existing implementations of this method do not make use of larger GPUs, as every training iteration is a long chain of small GPU operations that run one after another. XMimic and XSoma therefore shorten this chain and run the steps of every iteration at the same time on up to four GPUs. We compile the complete training loop with JAX, including the MuJoCo Warp simulator. For locomotion, XSoma leaves only the dynamics of the robot to the world model and computes everything else exactly, including the terrain height under the feet. It learns with a horizon of one second and without a critic. On four H100 GPUs, XMimic learns to track all 40 LAFAN1 clips with the Unitree G1 in 0.86 minutes, 3.7 times faster than BlinkMimic on one GPU. XSoma reaches the tracking target that Holosoma's tests set for FastSAC in 0.77 minutes, 12.3 times faster than FastSAC on one GPU, while needing only an eighth of its environment steps.",
-              "categories": [
-                "cs.RO",
-                "cs.LG"
-              ],
-              "published": "2026-11-16T03:22:51Z",
-              "url": "https://arxiv.org/abs/2611.20452",
-              "pdf_url": "https://arxiv.org/pdf/2611.20452v1",
-              "comment": "",
-              "figure_url": "https://arxiv.org/html/2611.20452v1/images/xmimic_teaser.png",
-              "figure_caption": "Fig. 1: XMimic and XSoma train policies for the Unitree G1 in under a minute of training on four H100 GPUs. Top, an XMimic policy after 54 seconds of training, shown at five frames of a LAFAN1 dance clip. Bottom, an XSoma policy after 46 seconds of training, walking over Holosoma’s rough terrain whi",
-              "figure_source": "html",
-              "video_url": null,
-              "links": {}
             }
           ]
         },
@@ -5966,7 +5973,7 @@
           ]
         }
       ],
-      "total": 26
+      "total": 25
     },
     {
       "name": "清华 / 北大 / 上交",
@@ -6817,6 +6824,43 @@
         {
           "name": "He Wang",
           "papers": [
+            {
+              "id": "2612.49157",
+              "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+              "authors": [
+                "Xuchuan Chen",
+                "Zekun Qi",
+                "Yintianrun Zhang",
+                "Ruixi Yu",
+                "Dairu Liu",
+                "Luyang Niu",
+                "Yuxuan Wan",
+                "Weiheng Liu",
+                "Zekai Li",
+                "Chenghuai Lin",
+                "Yingsheng Zhang",
+                "Zhuo Cao",
+                "He Wang",
+                "Li Yi"
+              ],
+              "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+              "categories": [
+                "cs.RO",
+                "cs.AI",
+                "cs.CV"
+              ],
+              "published": "2026-12-30T18:59:49Z",
+              "url": "https://arxiv.org/abs/2612.49157",
+              "pdf_url": "https://arxiv.org/pdf/2612.49157v1",
+              "comment": "Project Page: https://galaxygeneralrobotics.github.io/anthrovla/",
+              "figure_url": "https://arxiv.org/html/2612.49157v1/fig_teaser.png",
+              "figure_caption": "Figure 1 : AnthroVLA produces human-like whole-body loco-manipulation by learning only where the body interacts with the world. The policy, pretrained on egocentric human video, predicts only wrist and ankle poses, while a tracker trained on human motion moves the whole body. A-RTC executes each chu",
+              "figure_source": "html",
+              "video_url": null,
+              "links": {
+                "project": "https://galaxygeneralrobotics.github.io/anthrovla/"
+              }
+            },
             {
               "id": "2612.45950",
               "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
@@ -8606,7 +8650,7 @@
           ]
         }
       ],
-      "total": 82
+      "total": 83
     },
     {
       "name": "工业界研究团队",
